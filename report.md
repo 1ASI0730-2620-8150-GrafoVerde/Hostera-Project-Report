@@ -6654,7 +6654,7 @@ hasta ahora solo se conoce por lo que contaron en las entrevistas.
 
 Enlace al video final del video About-The-Team:
 
-https://sl1nk.com/jkoe8
+https://sl1nk.com/1jfx1i5
 
 # Bibliografía
 
