@@ -290,6 +290,7 @@ panorama operativo, como muestra la sección 5.2.3.8.
     - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
     - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
     - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+- [5.2.4. Sprint 4](#524-Sprint-4) 
 - [5.3. Validation Interviews](#53-validation-interviews)
   - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
   - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -6709,7 +6710,10 @@ World Wide Web Consortium. (2024). _Web Content Accessibility Guidelines (WCAG) 
 
 ## Anexo A. Videos de exposiciones
 
-- **AV1, Sprint Review, semana 4.** Exposición del informe y revisión del Sprint 1. https://1drv.ms/f/c/8d4ae682dbad6a14/IgCXbQYBxh5ZQLSHCeblDgTkAbiAPQvF9cBxkcFff5XFl_A?e=BxNv39.
+- **AV1, Sprint Review, semana 4.** Exposición del informe y revisión del Sprint 1. https://l1nq.com/7yn551a.
+- **TB1, Stage Review, semana 7.** Exposición del informe y revisión del Sprint 2. https://sl1nk.com/j1scqis.
+- **AV2, Sprint Review, semana 12.** Exposición del informe y revisión del Sprint 3. https://l1nq.com/rulqky5.
+- **TB2, Stage Review, semana 15.** Exposición del informe y revisión del Sprint 4.
 
 <div style="page-break-before: always;"></div>
 
