@@ -6509,9 +6509,9 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 ## 5.4. Video About-the-Product
 
-Enlace al video final del producto Hostera (versión integrada landing + frontend + backend ):
+Enlace al video final del producto Hostera (versión integrada website + frontend + backend ):
 
-https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231e443_upc_edu_pe/IQBG-jqc3HtGQ4Nhl_fB9DGlATGdRRIpyNh2Ox2LgyY4lrI?e=m6IWFv&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+https://sl1nk.com/jkoe8f4
 
 El video demuestra el funcionamiento del ecosistema desplegado: Website, perfil con acceso a las funciones de bookings, rooms, access control e inventory.
 
@@ -6649,6 +6649,12 @@ inventario y los accesos de cada propiedad. El producto ya puede usarse de princ
 fin, pero ninguna de sus hipótesis se ha probado todavía con administradores de hotel.
 Las entrevistas de validación tienen que poner la aplicación en sus manos y medir lo que
 hasta ahora solo se conoce por lo que contaron en las entrevistas.
+
+## Video About-the-Team
+
+Enlace al video final del video About-The-Team:
+
+https://sl1nk.com/jkoe8
 
 # Bibliografía
 
