@@ -6522,6 +6522,39 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 | **Productos evaluados** | Landing Page + Web Application |
 | **URL de la entrevista** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410105_upc_edu_pe/IQC-8Xgh2hOjQoTtTs1t9EoWAWZdUBxQvZ3IMSoXAbG4FTg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8QZyxe |
 
+| Campo | Entrevistado |
+| :--- | :--- |
+| **Nombres y apellidos** | Joaquín Fierro |
+| **Edad** | 24 años |
+| **Distrito** | San Miguel, Lima |
+| **Ocupación** | Administrador de hotel desde hace dos años; empezó en recepción hace cuatro |
+| **Establecimiento** | Una sede con 18 habitaciones (simples, dobles y dos matrimoniales) y siete trabajadores: tres en recepción, una persona en almacén y tres en limpieza |
+| **Fecha** | Por confirmar |
+| **Duración** | 15 min |
+| **Entrevistador** | Darnell Cuba Vega (`darnell1910`) |
+| **Modalidad** | Videollamada: el entrevistado usó la Landing Page y la Web Application mientras narraba lo que hacía |
+| **Productos evaluados** | Landing Page + Web Application |
+| **URL de la entrevista** | https://upcedupe-my.sharepoint.com/personal/u202410105_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202410105_upc_edu_pe%2FDocuments%2Fupc-pre-202620-1asi0730-8150-GrafoVerde-validacion-segmento2-joaquin-fierro%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E55f8f76c-1255-4b51-a0f9-3902e371c3ed |
+
+<img src="assets/chapter-5/validation-interview-joaquin-fierro.png" alt="Captura de la entrevista de validación con Joaquín Fierro por videollamada" style="width:70%; height:auto;"/>
+
+*Figura 5.57. Entrevista de validación con Joaquín Fierro por videollamada.*
+
+**Contexto.** Hoy las reservas llegan por WhatsApp, correo y Booking y se anotan en un Excel compartido; el almacén se lleva en un cuaderno, y las tarjetas de las habitaciones se graban con el programa de las cerraduras, que no se conecta con nada más. Trabaja desde una PC con Chrome en recepción y, fuera del hotel, desde el celular por WhatsApp. Conocer el estado del hotel le toma unos 40 minutos al día.
+
+| Tarea | Resultado | Observación |
+| :--- | :--- | :--- |
+| L1. Primera impresión de la Landing Page | Completada | Entendió que es un sistema para administrar hoteles y se reconoció en «Independent hotel». Lo primero que vio fue la imagen del panel con la ocupación; le pareció confuso que todo esté en inglés. |
+| L2. Plan y precio | Completada | En Pricing eligió Starter, de S/39 al mes, y le pareció razonable. Le faltó saber si hay periodo de prueba y si el precio está en soles o dólares. |
+| L3. Paso a la aplicación | Completada con indicación | El entrevistador le indicó el botón «Explore Starter» de la tarjeta del plan, que lo llevó al inicio de sesión. Reconoció la aplicación por sus colores. |
+| A1. Estado del hotel | Completada | Leyó dos llegadas, 40 % de ocupación y tres habitaciones libres en segundos, frente a sus 40 minutos diarios. Pidió ver también las salidas del día y lo cobrado. |
+| A2. Confirmar una reserva | Completada | Con el buscador encontró la reserva de José Lazarte y leyó que estaba pendiente y sin pago. Buscaría por apellido o número de documento. |
+| A3. Reserva nueva | Completada | Con «New booking» registró una habitación Standard del viernes 4 al domingo 6. Le pareció más rápido que revisar el Excel y escribir por WhatsApp; echó en falta el documento de identidad y la nacionalidad. |
+| A4. Insumos que se acaban | Completada con indicación | Reconoció el stock bajo de Shampoo bottles y, con la indicación del entrevistador, registró una entrada de 21 unidades. |
+| A5. Tarjeta perdida | Parcial | En Access Control ubicó la credencial RFID de la habitación 103 y vio que estaba vencida; en la sesión no se revisó quién entró a esa habitación. |
+
+**Valoración.** Calificó la facilidad de uso con 4 de 5: encontró todo sin ayuda, pero le costó la sección de accesos y le incomodó que la aplicación esté en inglés. Lo que más le gustó fue ver el estado del hotel apenas entra; lo que más le molestó, que la reserva no pida el documento del huésped. No entendió al inicio el término «Credentials»; propone «tarjetas» o «llaves». Sintió la Landing Page y la aplicación como el mismo producto. Agregaría la llegada automática de las reservas de Booking y avisos por WhatsApp cuando un insumo se acabe. La usaría, pagaría entre 40 y 60 soles al mes y la recomendaría porque ve el estado del hotel en segundos desde cualquier lugar. Pidió que la aplicación esté en español por defecto.
+
 ---
 
 ### 5.3.3. Evaluaciones según heurísticas
@@ -6550,6 +6583,17 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 | La sección de ubicaciones de almacenamiento no fue clara hasta abrirla. | Reconocer antes que recordar (arquitectura de información) | 2 | Agregar una descripción corta o un ejemplo en la pestaña. |
 | La consulta de disponibilidad se buscó primero en Bookings y después en Rooms. | Consistencia y estándares | 2 | Ofrecer la consulta de disponibilidad también desde la creación de la reserva. |
 | El entrevistado esperaba una sección de reportes de incidencias de habitaciones, que aún no existe (US031 y US032 pasan al Sprint 4). | Flexibilidad y eficiencia de uso | 1 | Mantener los reportes en el Sprint 4 y aclarar en la Landing Page qué funciones están disponibles hoy. |
+
+**Problemas observados en la entrevista con Joaquín Fierro.**
+
+| Problema | Heurística o principio | Severidad | Recomendación |
+| :--- | :--- | :---: | :--- |
+| La Landing Page y la aplicación abren en inglés; el personal de recepción no siempre lo habla. | Diseño inclusivo | 3 | Abrir en español por defecto o según el idioma del navegador. |
+| La reserva no pide el documento de identidad ni la nacionalidad del huésped. | Relación entre el sistema y el mundo real | 3 | Agregar esos campos al registro de la reserva o del huésped. |
+| El término «Credentials» no se entendió al inicio. | Relación entre el sistema y el mundo real | 2 | Usar «tarjetas» o «llaves de acceso» en la interfaz en español. |
+| La sección de accesos le costó más que las demás. | Reconocer antes que recordar | 2 | Simplificar la vista de credenciales y mostrar primero las de huéspedes. |
+| La búsqueda de reservas no permite usar el número de documento. | Flexibilidad y eficiencia de uso | 2 | Buscar también por documento y por apellido. |
+| Pricing no dice si hay periodo de prueba ni aclara la moneda. | Ayuda y documentación | 1 | Indicar la moneda y las condiciones de prueba en cada plan. |
 
 ## 5.4. Video About-the-Product
 
