@@ -13,6 +13,7 @@ local MIN_TOKEN_LENGTH = 12
 -- Approximate layout constants for A4 with 2 cm margins.
 local CONTENT_WIDTH = 482 -- points
 local CELL_PADDING = 10   -- points per cell (left and right padding)
+local MAX_KEPT_LINES = 10 -- rows up to this many lines are not split
 local CHAR_WIDTH = { normal = 6.2, dense = 5.6 } -- points per character
 
 local function add_breaks(text)
@@ -140,6 +141,26 @@ function Table(table)
 
   for index = 1, columns do
     table.colspecs[index] = { table.colspecs[index][1], widths[index] }
+  end
+
+  -- Short rows are kept on one page; tall rows may still break across pages.
+  local function mark_short_rows(rows)
+    for _, row in ipairs(rows) do
+      local lines = 0
+      for index, cell in ipairs(row.cells) do
+        if widths[index] then
+          local text = pandoc.utils.stringify(cell.contents):gsub(ZWSP, "")
+          local capacity = math.max((widths[index] * CONTENT_WIDTH - CELL_PADDING) / char_width, 1)
+          lines = math.max(lines, math.ceil(text_length(text) / capacity))
+        end
+      end
+      if lines <= MAX_KEPT_LINES then
+        row.attr.classes:insert("keep")
+      end
+    end
+  end
+  for _, body in ipairs(table.bodies) do
+    mark_short_rows(body.body)
   end
 
   table.attr.classes:insert("fitted")

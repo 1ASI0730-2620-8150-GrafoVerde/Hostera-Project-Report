@@ -7057,6 +7057,10 @@ Las tareas de la Web Application recorren los user flows de consulta del panoram
 | **Productos evaluados** | Landing Page + Web Application |
 | **URL de la entrevista** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410105_upc_edu_pe/IQC-8Xgh2hOjQoTtTs1t9EoWAWZdUBxQvZ3IMSoXAbG4FTg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8QZyxe |
 
+<img src="assets/chapter-5/validation-interview-OttoCuba.png" alt="Captura de la entrevista de validación con Otto Cuba por videollamada" style="width:70%; height:auto;"/>
+
+*Figura 5.70. Entrevista de validación con Otto Cuba por videollamada.*
+
 #### Segmento 02: Pequeñas cadenas hoteleras
 
 | Campo | Entrevistado                   |
@@ -7070,10 +7074,6 @@ Las tareas de la Web Application recorren los user flows de consulta del panoram
 <img src="assets/chapter-5/validation-interview-wilson.png" alt="Captura de la entrevista de validación con Wilson Zapata por videollamada" style="width:70%; height:auto;"/>
 
 *Figura 5.71. Entrevista de validación con Wilson Zapata por videollamada.*
-
-<img src="assets/chapter-5/validation-interview-OttoCuba.png" alt="Captura de la entrevista de validación con Otto Cuba por videollamada" style="width:70%; height:auto;"/>
-
-*Figura 5.71. Entrevista de validación con Otto Cuba por videollamada.*
 
 | Campo | Entrevistado |
 | :--- | :--- |
@@ -7091,7 +7091,7 @@ Las tareas de la Web Application recorren los user flows de consulta del panoram
 
 <img src="assets/chapter-5/validation-interview-joaquin-fierro.png" alt="Captura de la entrevista de validación con Joaquín Fierro por videollamada" style="width:70%; height:auto;"/>
 
-*Figura 5.70. Entrevista de validación con Joaquín Fierro por videollamada.*
+*Figura 5.72. Entrevista de validación con Joaquín Fierro por videollamada.*
 
 **Contexto.** Hoy las reservas llegan por WhatsApp, correo y Booking y se anotan en un Excel compartido; el almacén se lleva en un cuaderno, y las tarjetas de las habitaciones se graban con el programa de las cerraduras, que no se conecta con nada más. Trabaja desde una PC con Chrome en recepción y, fuera del hotel, desde el celular por WhatsApp. Conocer el estado del hotel le toma unos 40 minutos al día.
 
@@ -7187,7 +7187,7 @@ Problema: «Explore Starter» del encabezado y de la portada lleva a la tarjeta 
 
 <img src="assets/chapter-5/validation-landing-pricing.png" alt="Sección Pricing de la Landing Page publicada, con los planes y el botón «Explore Starter» del encabezado" style="width:100%; height:auto;"/>
 
-*Figura 5.71. Sección Pricing de la Landing Page, con el botón «Explore Starter» del encabezado y el límite de 10 habitaciones del plan Starter.*
+*Figura 5.73. Sección Pricing de la Landing Page, con el botón «Explore Starter» del encabezado y el límite de 10 habitaciones del plan Starter.*
 
 Recomendación: Que el botón del encabezado lleve a la aplicación, como el de la tarjeta del plan, o que su texto indique que muestra los planes.
 
@@ -7197,7 +7197,7 @@ Severidad: 3
 
 Heurística violada: Usability: Relación entre el sistema y el mundo real
 
-Problema: El plan Starter cubre hasta 10 habitaciones y Professional está pensado para cadenas; un hotel mediano de una sola sede no encuentra su plan. Se observó en la sesión con Diego López. La Figura 5.71 muestra la vista correspondiente.
+Problema: El plan Starter cubre hasta 10 habitaciones y Professional está pensado para cadenas; un hotel mediano de una sola sede no encuentra su plan. Se observó en la sesión con Diego López. La Figura 5.73 muestra la vista correspondiente.
 
 Recomendación: Revisar los límites de los planes o agregar una opción para hoteles de una sede con más de 10 habitaciones.
 
@@ -7211,7 +7211,7 @@ Problema: El ajuste de existencias se interpretó como un pedido al proveedor. S
 
 <img src="assets/chapter-5/validation-inventory-items.png" alt="Listado de artículos de inventario con las acciones de ajuste de existencias" style="width:100%; height:auto;"/>
 
-*Figura 5.72. Artículos de inventario con la acción de ajuste de existencias en la columna Actions.*
+*Figura 5.74. Artículos de inventario con la acción de ajuste de existencias en la columna Actions.*
 
 Recomendación: Nombrar la acción como registro de entradas y salidas, y explicar su efecto.
 
@@ -7225,7 +7225,7 @@ Problema: La sección de ubicaciones de almacenamiento no fue clara hasta abrirl
 
 <img src="assets/chapter-5/validation-storage-locations.png" alt="Pestaña de ubicaciones de almacenamiento del inventario" style="width:100%; height:auto;"/>
 
-*Figura 5.73. Pestaña Storage locations del inventario.*
+*Figura 5.75. Pestaña Storage locations del inventario.*
 
 Recomendación: Agregar una descripción corta o un ejemplo en la pestaña.
 
@@ -7269,7 +7269,7 @@ Problema: La reserva no pide el documento de identidad ni la nacionalidad del hu
 
 <img src="assets/chapter-5/validation-new-booking.png" alt="Formulario de nueva reserva sin campos de documento ni nacionalidad del huésped" style="width:100%; height:auto;"/>
 
-*Figura 5.74. Formulario de nueva reserva, que pide nombre, correo, teléfono e idioma del huésped, sin documento ni nacionalidad.*
+*Figura 5.76. Formulario de nueva reserva, que pide nombre, correo, teléfono e idioma del huésped, sin documento ni nacionalidad.*
 
 Recomendación: Agregar esos campos al registro de la reserva o del huésped.
 
@@ -7283,7 +7283,7 @@ Problema: El término «Credentials» no se entendió al inicio. Se observó en 
 
 <img src="assets/chapter-5/validation-access-control.png" alt="Listado de credenciales de Access Control con la columna Credential" style="width:100%; height:auto;"/>
 
-*Figura 5.75. Vista Access control, con las credenciales de huéspedes y de personal en una misma lista.*
+*Figura 5.77. Vista Access control, con las credenciales de huéspedes y de personal en una misma lista.*
 
 Recomendación: Usar «tarjetas» o «llaves de acceso» en la interfaz en español.
 
@@ -7293,7 +7293,7 @@ Severidad: 2
 
 Heurística violada: Usability: Reconocer antes que recordar
 
-Problema: La sección de accesos le costó más que las demás. Se observó en la sesión con Joaquín Fierro. La Figura 5.75 muestra la vista correspondiente.
+Problema: La sección de accesos le costó más que las demás. Se observó en la sesión con Joaquín Fierro. La Figura 5.77 muestra la vista correspondiente.
 
 Recomendación: Simplificar la vista de credenciales y mostrar primero las de huéspedes.
 
@@ -7313,7 +7313,7 @@ Severidad: 1
 
 Heurística violada: Usability: Ayuda y documentación
 
-Problema: Pricing no dice si hay periodo de prueba ni aclara la moneda. Se observó en la sesión con Joaquín Fierro. La Figura 5.71 muestra la vista correspondiente.
+Problema: Pricing no dice si hay periodo de prueba ni aclara la moneda. Se observó en la sesión con Joaquín Fierro. La Figura 5.73 muestra la vista correspondiente.
 
 Recomendación: Indicar la moneda y las condiciones de prueba en cada plan.
 
@@ -7340,7 +7340,7 @@ sistema, no es nada complejo».
 
 <img src="assets/chapter-5/about-the-product-video.png" alt="Cuadro del video About-the-Product con el testimonio de validación del Hotel Bahía de Cuba" style="width:80%; height:auto;"/>
 
-*Figura 5.58. Cuadro del video About-the-Product con el testimonio de validación del Hotel Bahía de Cuba.*
+*Figura 5.78. Cuadro del video About-the-Product con el testimonio de validación del Hotel Bahía de Cuba.*
 
 - **Versión publicada:** https://sl1nk.com/jkoe8f4
 - **Versión incrustada en la Landing Page (sección Product):** https://1asi0730-2620-8150-grafoverde.github.io/hostera-landing-page/#product

@@ -108,6 +108,10 @@ table tbody {
   border-bottom: 0;
 }
 
+table tr.keep {
+  break-inside: avoid;
+}
+
 table th,
 table td {
   padding: 0.35em 0.5em;
