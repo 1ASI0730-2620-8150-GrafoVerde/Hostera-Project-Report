@@ -176,6 +176,32 @@ panorama operativo, como muestra la sección 5.2.3.8.
 
 *Evidencia 6. Historial de commits de la rama `develop` del repositorio del Project Report durante AV2, con los aportes de los cinco integrantes.*
 
+## TB2
+
+Durante TB2 el informe siguió trabajándose en ramas de funcionalidad integradas en
+`develop` con Git Flow y mensajes Conventional Commits. Entre el 13 y el 30 de noviembre
+de 2026 se registraron 35 commits sin contar los de merge, y cuatro integrantes aportaron
+al informe. El trabajo se concentró en el Sprint 4, las Validation Interviews y la
+publicación de las versiones del informe.
+
+| Integrante | Aportes al informe en TB2 | Commits |
+|---|---|---:|
+| Joaquin Cuba (`joacuba`) | Versiones `0.7.0` a `0.8.0` del informe y ajuste de las tablas del PDF; PDF del informe en el repositorio; Sprint Backlog 4 y evidencia de desarrollo, ejecución, documentación de servicios, despliegue y colaboración del Sprint 4; formato de evaluación heurística de la validación; Student Outcome y colaboración en el informe de TB2. | 15 |
+| Mateo Condori (`BeyaminUv`) | Sprint Planning 4 y matriz de líderes y colaboradores; diseño de las Validation Interviews, tareas por segmento y primeros hallazgos heurísticos; enlaces de los videos About-the-Product, About-the-Team y de navegación del Sprint 4. | 15 |
+| José Santana (`JhosBY2005`) | Registro de las entrevistas de validación con Diego López y Joaquín Fierro, la sesión guiada del segmento 1 y la corrección del hallazgo sobre «Explore Starter». | 4 |
+| Darnell Cuba (`darnell1910`) | Registro de la entrevista de validación con Otto Cuba. | 1 |
+| Juan Diego Flores (`YopoFlores`) | Sin commits en el informe durante TB2. | 0 |
+
+<div style="page-break-before: always;"></div>
+
+<img src="assets/project-report-collaboration-insights/tb2-commits-by-member.svg" alt="Commits por integrante en el repositorio del informe durante TB2" style="width:100%; height:auto;"/>
+
+*Evidencia 7. Commits por integrante en la rama `develop` del repositorio del Project Report durante TB2.*
+
+<img src="assets/project-report-collaboration-insights/tb2-github-commits.png" alt="Historial de commits de la rama develop del repositorio del Project Report en GitHub durante TB2" style="width:100%; height:auto;"/>
+
+*Evidencia 8. Historial de commits de la rama `develop` del repositorio del Project Report durante TB2.*
+
 <div style="page-break-before: always;"></div>
 
 # Contenido
