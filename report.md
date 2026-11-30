@@ -6505,7 +6505,7 @@ En la matriz Leadership-and-Collaboration (LACX), `L` representa al líder del a
 | Team Member                      | GitHub Username | Backend Finalization | Frontend Integration | Email Integration | Services Documentation | Deployment and Documentation |     
 |----------------------------------| --- |:--------------------:|:--------------------:|:-----------------:|:----------------------:|:----------------------------:| 
 | Cuba Pareja, Joaquin Antonio     | `joacuba` |          L           |          C           |         L         |           C            |              L               |   
-| Cuba Vega, Darnell Yadir         | `darnell1910` |         N/A          |         N/A          |        N/A        |           C            |             N/A              |    
+| Cuba Vega, Darnell Yadir         | `darnell1910` |         N/A          |         N/A          |        N/A        |           C            |              C               |    
 | Condori Urviola, Mateo Sebastián | `BeyaminUv` |          C           |          L           |        N/A        |           L            |             N/A              |
 | Santana Luna, José Antonio       | `JhosBY2005` |         N/A          |         N/A          |        N/A        |           C            |             N/A              |  
 
