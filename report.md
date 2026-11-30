@@ -4365,6 +4365,22 @@ republica desde el último tag estable de `main`. Como los despliegues se realiz
 siempre desde `main`, la versión restituida corresponde a un tag registrado en el
 `CHANGELOG.md` del repositorio.
 
+
+
+Durante los Sprints 2 y 3 se desplegaron la Landing Page, la Frontend Web Application, la API de datos de demostración y los RESTful Web Services de Hostera en sus respectivos entornos. La Landing Page se publica mediante GitHub Pages, mientras que la Frontend Web Application cuenta con su despliegue original en Firebase Hosting. La API de datos de demostración se ejecuta como un servicio web en Render, utilizando json-server sobre los archivos versionados del repositorio del frontend. Por su parte, los RESTful Web Services, desarrollados con ASP.NET Core, se desplegaron en Amazon Web Services (AWS) mediante Amazon ECS, utilizando una imagen Docker almacenada en Docker Hub.
+
+Asimismo, durante el Sprint 4 se configuró un nuevo despliegue de la Frontend Web Application en AWS Amplify, conectado a la rama `feature/amplify-hosting` del repositorio del frontend. Esta configuración permite automatizar la publicación de la aplicación a partir de dicha rama y disponer de un entorno desplegado en AWS para validar la integración con los servicios backend. También se incorporó la licencia gratuita de PrimeVue, eliminando el aviso visual de licencia que aparecía anteriormente en la interfaz.
+
+El backend se encuentra desplegado en Amazon ECS bajo el servicio `u202410105-api`, y cuenta con un endpoint de health check que permite verificar su disponibilidad. La imagen utilizada para el despliegue se encuentra publicada en Docker Hub, en el repositorio `darnell1910/hostera-platform`. El siguiente registro resume la configuración de despliegue de cada producto:
+
+| Producto | Entorno objetivo | Fuente | Comando de build | Comando de publicación | URL pública |
+| --- | --- | --- | --- | --- | --- |
+| Landing Page | GitHub Pages | Rama `main` y carpeta `/ (root)` de `landing-page` | No requiere build: el sitio se sirve como HTML, CSS y JavaScript estáticos. | Publicación automática del flujo de GitHub Pages al integrar en `main`. | https://1asi0730-2620-8150-grafoverde.github.io/hostera-landing-page/ |
+| Frontend Web Application | Firebase Hosting | Copia local de `hostera-frontend-wa` | `npm run build`, que genera el directorio `dist/`. | `npm run deploy`, que construye la aplicación y ejecuta `firebase deploy --only hosting`. | https://hostera-f4116.web.app/ |
+| API de datos de demostración | Render (Web Service) | Rama `main` de `hostera-frontend-wa`, desde la raíz del repositorio | `npm ci` | `npm run server:start -- --host 0.0.0.0 --port $PORT`, que reconstruye `server/db.json` desde `server/data/` e inicia json-server. | https://hostera-frontend.onrender.com |
+| RESTful Web Services | Amazon Web Services (AWS) – Amazon ECS | Imagen Docker publicada en Docker Hub: `darnell1910/hostera-platform`. Servicio ECS `u202410105-api`. | `dotnet publish` del proyecto ASP.NET Core y construcción de la imagen Docker. | Despliegue de la imagen Docker en Amazon ECS mediante el servicio `u202410105-api`. | https://u2-f3ebee09069b4e98b66a816f078f7f18.ecs.us-east-1.on.aws/health |
+| Frontend Web Application (AWS) | Amazon Web Services (AWS) – Amplify | Rama `feature/amplify-hosting` del repositorio `hostera-frontend-wa`, con configuración de Amplify incorporada. | Build automatizado de la aplicación frontend mediante la configuración de compilación de AWS Amplify. | Publicación y despliegue automatizado desde la rama `feature/amplify-hosting` conectada a AWS Amplify. | https://feature-amplify-hosting.d1n0idd11w6le5.amplifyapp.com |
+
 Los procedimientos de migración de base de datos se documentarán junto con los
 RESTful Web Services, porque la API de datos de demostración no utiliza un motor de
 base de datos: su estado se define por completo en los archivos versionados del
@@ -6900,12 +6916,14 @@ token de la sesión en la cabecera `Authorization` de cada petición a
 desde la rama `main` en su versión `v3.0.0`, que inserta los videos About-the-Product y
 About-the-Team y los sirve desde el mismo sitio.
 
-| Product | Repository | Deployment Platform | Source | Public URL | Version |
-|---|---|---|---|---|---|
-| Landing Page | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page | GitHub Pages | `main` / `/ (root)` | https://1asi0730-2620-8150-grafoverde.github.io/hostera-landing-page/ | `v3.0.0` |
-| Frontend Web Application | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa | Firebase Hosting | `dist/`, generado y publicado con `npm run deploy` | https://hostera-f4116.web.app/ | `v3.1.0` |
-| RESTful Web Services | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform | Render (Web Service con Docker, desde un Blueprint) | `main`, con `Dockerfile` y `render.yaml` | https://hostera-platform.onrender.com/scalar/v1 | `2.1.0` |
-| Base de datos | No aplica | Aiven for MySQL (Developer-1) | Conexión cifrada desde los RESTful Web Services, con migraciones al iniciar | No aplica | MySQL |
+| Product                        | Repository | Deployment Platform                                 | Source                                                                      | Public URL | Version  |
+|--------------------------------|---|-----------------------------------------------------|-----------------------------------------------------------------------------|---|----------|
+| Landing Page                   | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page | GitHub Pages                                        | `main` / `/ (root)`                                                         | https://1asi0730-2620-8150-grafoverde.github.io/hostera-landing-page/ | `v3.0.0` |
+| Frontend Web Application       | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa | Firebase Hosting                                    | `dist/`, generado y publicado con `npm run deploy`                          | https://hostera-f4116.web.app/ | `v3.1.0` |
+| RESTful Web Services           | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform | Render (Web Service con Docker, desde un Blueprint) | `main`, con `Dockerfile` y `render.yaml`                                    | https://hostera-platform.onrender.com/scalar/v1 | `2.1.0`  |
+| (AWS) Frontend Web Application | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa | Amazon Web Services (AWS) – Amplify                                  | Rama `feature/amplify-hosting` del repositorio del frontend                 | https://feature-amplify-hosting.d1n0idd11w6le5.amplifyapp.com| `v1.0.0` |
+| (AWS) RESTful Web Services     | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform | Amazon Web Services (AWS) – Amazon ECS (Web Service con Docker, desde un Blueprint)     | `main`, con `Dockerfile` y `render.yaml`                                    | https://u2-f3ebee09069b4e98b66a816f078f7f18.ecs.us-east-1.on.aws/health | `1.0.0`  |
+| Base de datos                  | No aplica | Aiven for MySQL (Developer-1)                       | Conexión cifrada desde los RESTful Web Services, con migraciones al iniciar | No aplica | MySQL    |
 
 <img src="assets/chapter-5/sprint-4-platform-release-2-1-0.png" alt="Release 2.1.0 de los RESTful Web Services en GitHub" style="width:100%; height:auto;"/>
 
@@ -7041,6 +7059,10 @@ Las tareas de la Web Application recorren los user flows de consulta del panoram
 | **Duración** | 26 min                         |
 | **Productos evaluados** | Landing Page + Web Application |
 
+<img src="assets/chapter-5/validation-interview-wilson.png" alt="Captura de la entrevista de validación con Wilson Zapata por videollamada" style="width:70%; height:auto;"/>
+
+*Figura 5.71. Entrevista de validación con Wilson Zapata por videollamada.*
+
 | Campo | Entrevistado |
 | :--- |:-------------------------------|
 | **Nombres y apellidos** | Otto Cuba |
@@ -7050,6 +7072,10 @@ Las tareas de la Web Application recorren los user flows de consulta del panoram
 | **Duración** | 36 min |
 | **Productos evaluados** | Landing Page + Web Application |
 | **URL de la entrevista** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410105_upc_edu_pe/IQC-8Xgh2hOjQoTtTs1t9EoWAWZdUBxQvZ3IMSoXAbG4FTg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8QZyxe |
+
+<img src="assets/chapter-5/validation-interview-OttoCuba.png" alt="Captura de la entrevista de validación con Otto Cuba por videollamada" style="width:70%; height:auto;"/>
+
+*Figura 5.71. Entrevista de validación con Otto Cuba por videollamada.*
 
 | Campo | Entrevistado |
 | :--- | :--- |
