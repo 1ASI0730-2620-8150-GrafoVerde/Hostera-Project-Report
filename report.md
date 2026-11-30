@@ -6492,7 +6492,7 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 | :--- | :--- | :--- |
 | L1. Primera impresión de la Landing Page | Completada | Describió la propuesta a partir de la imagen del panel: inventario, habitaciones, reservas, accesos y reportes. Destacó tener «todo en una sola parte» sin cambiar de herramienta. |
 | L2. Plan y precio | Completada con aclaración | En el primer intento entendió «precios» como el precio de las habitaciones; tras aclarar la pregunta encontró Pricing en el encabezado. Eligió el plan Professional por los reportes y el soporte prioritario, aunque ese plan está pensado para cadenas de 2 a 5 sedes. |
-| L3. Paso a la aplicación | Completada con desvío | Eligió «Explore Starter» en la tarjeta del plan, que lleva a la sección del plan dentro de la misma página y no a la aplicación; luego identificó «Sign in» como entrada. |
+| L3. Paso a la aplicación | Completada con desvío | Eligió «Explore Starter». Estando ya en la sección de precios, el clic no cambió la página: el botón del encabezado lleva a la tarjeta del plan (`#starter`) y no a la aplicación. Luego identificó «Sign in» como entrada. |
 | A1. Estado del hotel | Completada | Leyó las llegadas del día y ubicó en el resumen las habitaciones libres y la ocupación; lo primero que vio fueron los ingresos. Valoró ver los estados de habitación (disponible, ocupada, bloqueada, fuera de servicio). |
 | A2. Confirmar una reserva | Completada | Fue directo a Bookings y leyó que la reserva de Jorge Vilca estaba pendiente y sin pago. |
 | A3. Disponibilidad para una reserva nueva | Parcial | Buscó primero en las fechas de Bookings y después en Rooms, donde ubicó la disponibilidad por fechas. En la sesión no se registró la reserva. |
@@ -6544,7 +6544,7 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 | Problema | Heurística o principio | Severidad | Recomendación |
 | :--- | :--- | :---: | :--- |
-| En la tarjeta de precios, «Explore Starter» lleva a la sección `#starter` de la misma página; el entrevistado esperaba entrar a la aplicación. | Relación entre el sistema y el mundo real | 2 | Que el botón de la tarjeta lleve al inicio de sesión de la aplicación, como el del encabezado. |
+| «Explore Starter» del encabezado y de la portada lleva a la tarjeta del plan (`#starter`); desde la sección de precios el clic no produce un cambio visible, y el entrevistado esperaba entrar a la aplicación. | Visibilidad del estado del sistema | 2 | Que el botón del encabezado lleve a la aplicación, como el de la tarjeta del plan, o que su texto indique que muestra los planes. |
 | El plan Starter cubre hasta 10 habitaciones y Professional está pensado para cadenas; un hotel mediano de una sola sede no encuentra su plan. | Relación entre el sistema y el mundo real | 3 | Revisar los límites de los planes o agregar una opción para hoteles de una sede con más de 10 habitaciones. |
 | El ajuste de existencias se interpretó como un pedido al proveedor. | Relación entre el sistema y el mundo real | 2 | Nombrar la acción como registro de entradas y salidas, y explicar su efecto. |
 | La sección de ubicaciones de almacenamiento no fue clara hasta abrirla. | Reconocer antes que recordar (arquitectura de información) | 2 | Agregar una descripción corta o un ejemplo en la pestaña. |
