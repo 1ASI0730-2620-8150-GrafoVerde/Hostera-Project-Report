@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="547.2pt" height="230.4pt" viewBox="0 0 547.2 230.4" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect width="547.2" height="230.4" fill="#fcfcfb"/>
+<line x1="155.26" y1="25.16" x2="155.26" y2="193.02" stroke="#e3e2de" stroke-width="0.8"/>
+<text x="155.26" y="204.02" font-size="9" fill="#52514e" text-anchor="middle">0</text>
+<line x1="231.49" y1="25.16" x2="231.49" y2="193.02" stroke="#e3e2de" stroke-width="0.8"/>
+<text x="231.49" y="204.02" font-size="9" fill="#52514e" text-anchor="middle">15</text>
+<line x1="307.72" y1="25.16" x2="307.72" y2="193.02" stroke="#e3e2de" stroke-width="0.8"/>
+<text x="307.72" y="204.02" font-size="9" fill="#52514e" text-anchor="middle">30</text>
+<line x1="383.94" y1="25.16" x2="383.94" y2="193.02" stroke="#e3e2de" stroke-width="0.8"/>
+<text x="383.94" y="204.02" font-size="9" fill="#52514e" text-anchor="middle">45</text>
+<line x1="460.17" y1="25.16" x2="460.17" y2="193.02" stroke="#e3e2de" stroke-width="0.8"/>
+<text x="460.17" y="204.02" font-size="9" fill="#52514e" text-anchor="middle">60</text>
+<line x1="536.40" y1="25.16" x2="536.40" y2="193.02" stroke="#e3e2de" stroke-width="0.8"/>
+<text x="536.40" y="204.02" font-size="9" fill="#52514e" text-anchor="middle">75</text>
+<rect x="155.26" y="31.87" width="294.75" height="20.14" fill="#2a78d6"/>
+<rect x="450.01" y="31.87" width="66.06" height="20.14" fill="#e3893f"/>
+<text x="151.26" y="44.95" font-size="9" fill="#52514e" text-anchor="end">Mateo Condori (BeyaminUv)</text>
+<text x="520.07" y="44.95" font-size="9" fill="#0b0b0b">71</text>
+<rect x="155.26" y="65.45" width="223.60" height="20.14" fill="#2a78d6"/>
+<rect x="378.86" y="65.45" width="66.06" height="20.14" fill="#e3893f"/>
+<rect x="444.93" y="65.45" width="15.25" height="20.14" fill="#3aa37a"/>
+<text x="151.26" y="78.52" font-size="9" fill="#52514e" text-anchor="end">Joaquin Cuba (joacuba)</text>
+<text x="464.17" y="78.52" font-size="9" fill="#0b0b0b">60</text>
+<rect x="155.26" y="99.02" width="25.41" height="20.14" fill="#e3893f"/>
+<text x="151.26" y="112.09" font-size="9" fill="#52514e" text-anchor="end">Darnell Cuba (darnell1910)</text>
+<text x="184.67" y="112.09" font-size="9" fill="#0b0b0b">5</text>
+<text x="151.26" y="145.66" font-size="9" fill="#52514e" text-anchor="end">José Santana (JhosBY2005)</text>
+<text x="159.26" y="145.66" font-size="9" fill="#0b0b0b">0</text>
+<text x="151.26" y="179.23" font-size="9" fill="#52514e" text-anchor="end">Juan Diego Flores (YopoFlores)</text>
+<text x="159.26" y="179.23" font-size="9" fill="#0b0b0b">0</text>
+<text x="345.83" y="15" font-size="11" fill="#0b0b0b" text-anchor="middle">Commits por integrante y repositorio · Sprint 4 (136 commits)</text>
+<text x="345.83" y="218.02" font-size="9" fill="#52514e" text-anchor="middle">Commits funcionales del Sprint 4, sin commits de merge</text>
+<rect x="421.4" y="112.44720000000001" width="14" height="6" fill="#2a78d6"/><text x="440.4" y="118.44720000000001" font-size="8" fill="#52514e">hostera-platform</text>
+<rect x="421.4" y="125.44720000000001" width="14" height="6" fill="#e3893f"/><text x="440.4" y="131.4472" font-size="8" fill="#52514e">hostera-frontend-wa</text>
+<rect x="421.4" y="138.4472" width="14" height="6" fill="#3aa37a"/><text x="440.4" y="144.4472" font-size="8" fill="#52514e">hostera-landing-page</text>
+</svg>

@@ -298,6 +298,7 @@ panorama operativo, como muestra la sección 5.2.3.8.
     - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
     - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
     - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+    - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
 - [5.3. Validation Interviews](#53-validation-interviews)
   - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
   - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -6539,10 +6540,11 @@ El Sprint 4 se desarrolla en los repositorios de los RESTful Web Services
 (https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform), de la Frontend Web
 Application (https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa) y de la
 Landing Page (https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page). Cada
-aspecto se trabajó en su propia rama de funcionalidad y se integró en `develop` con Git
-Flow. Entre el 12 y el 25 de noviembre de 2026 se registraron 131 commits sin contar los
-de merge: 79 de Identity and Access Management, 39 del envío de correos y de las
-migraciones de la base de datos, y 13 de las versiones publicadas y de la Landing Page.
+aspecto se trabajó en su propia rama de funcionalidad con Git Flow. Entre el 12 y el 30
+de noviembre de 2026 se registraron 136 commits sin contar los de merge: 79 de Identity
+and Access Management, 39 del envío de correos y de las migraciones de la base de datos,
+5 de la publicación en AWS Amplify Hosting y 13 de las versiones publicadas y de la
+Landing Page.
 
 **Identity and Access Management.** La rama `feature/iam` de los servicios construye el
 bounded context de IAM: el agregado `User` con contraseñas protegidas con BCrypt, la
@@ -6705,6 +6707,26 @@ La tabla siguiente registra los 39 commits de estas ramas, sin los commits de me
 | [hostera-platform](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform) | `feature/database-migrations` | [`8763ec1`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform/commit/8763ec1005be5a5986447b1e8e5e4ae113a2c50e) | `feat(shared): apply pending migrations on startup` | Sin cuerpo | 2026-11-24 |
 | [hostera-platform](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform) | `feature/database-migrations` | [`5065237`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform/commit/5065237de06ae983ea8405147a0c7ed7655a7c46) | `docs: record the move to migrations applied on startup` | Sin cuerpo | 2026-11-24 |
 | [hostera-platform](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform) | `feature/database-migrations` | [`ff11709`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform/commit/ff1170925c9f52988ae2df04fa90f52f2ea4c4db) | `docs: explain how the database schema evolves with migrations` | Sin cuerpo | 2026-11-24 |
+
+**Publicación en AWS Amplify Hosting.** La rama `feature/amplify-hosting` de la
+aplicación agrega la configuración para publicar la Frontend Web Application en AWS
+Amplify Hosting: el archivo de compilación con la versión de Node.js, la caché de los
+archivos con hash, la regla que sirve las fuentes de íconos y la documentación del
+proceso de publicación.
+
+| Rama | Repositorio | Contenido | Líder | Commits | Periodo |
+|---|---|---|---|---:|---|
+| `feature/amplify-hosting` | hostera-frontend-wa | Configuración de compilación y caché para AWS Amplify Hosting, regla para las fuentes de íconos y documentación de la publicación. | Darnell Cuba | 5 | 2026-11-30 |
+
+La tabla siguiente registra los 5 commits de esta rama.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| [hostera-frontend-wa](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa) | `feature/amplify-hosting` | [`dd1a2bd`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa/commit/dd1a2bd7a6dde7c062db60a7540aa87f61b293ce) | `build: add the AWS Amplify Hosting build settings` | Sin cuerpo | 2026-11-30 |
+| [hostera-frontend-wa](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa) | `feature/amplify-hosting` | [`521f4ce`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa/commit/521f4ce1047ab0a7e3b41fbe3422e145424bf610) | `build: cache the hashed assets in AWS Amplify Hosting` | Sin cuerpo | 2026-11-30 |
+| [hostera-frontend-wa](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa) | `feature/amplify-hosting` | [`87c1455`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa/commit/87c1455af65d8c24afbbd6c015a9ff9a58bc414f) | `docs: explain how to publish the SPA with AWS Amplify Hosting` | Sin cuerpo | 2026-11-30 |
+| [hostera-frontend-wa](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa) | `feature/amplify-hosting` | [`6d5e427`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa/commit/6d5e4279986da40d8fb4ce86317cc0b9c814766a) | `docs(changelog): record the AWS Amplify Hosting settings` | Sin cuerpo | 2026-11-30 |
+| [hostera-frontend-wa](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa) | `feature/amplify-hosting` | [`3f2a778`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa/commit/3f2a778d28526157800ef40accbca1fa5327866d) | `docs: give the Amplify rewrite rule that serves the icon fonts` | Sin cuerpo | 2026-11-30 |
 
 **Versiones y Landing Page.** En los servicios, `release/2.0.0` publica IAM, el envío de
 correos y las migraciones, y `release/2.1.0` el perfil de los usuarios. En la aplicación,
@@ -6871,6 +6893,54 @@ About-the-Team y los sirve desde el mismo sitio.
 
 *Figura 5.65. Landing Page publicada en su versión `v3.0.0`, con el video About-the-Product en la sección de producto.*
 
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+En el Sprint 4 el trabajo de implementación se concentró en tres integrantes. Mateo
+Condori construyó el bounded context de IAM en los RESTful Web Services, con la
+autorización por organización en todos los contextos y el perfil de los usuarios, y las
+páginas de inicio de sesión, de registro y el menú de la cuenta en la Frontend Web
+Application. Joaquin Cuba construyó el contexto Communications con el envío de correos a
+través de Resend, las migraciones de la base de datos y la conexión de la aplicación con
+la autenticación, y publicó las versiones de los servicios, de la aplicación y de la
+Landing Page. Darnell Cuba preparó la publicación de la Frontend Web Application en
+AWS Amplify Hosting, con su configuración de compilación y su documentación. El trabajo se
+desarrolló entre el 13 y el 30 de noviembre de 2026.
+
+José Santana y Juan Diego Flores no registran commits en los repositorios de los
+productos durante el Sprint 4. En el mismo periodo, José Santana y Darnell Cuba
+realizaron las entrevistas de validación con Diego López y Joaquín Fierro, que se
+registran en la sección 5.3.
+
+| Integrante | Aspectos liderados | hostera-platform | hostera-frontend-wa | hostera-landing-page | Total |
+|---|---|---:|---:|---:|---:|
+| Mateo Condori (`BeyaminUv`) | Identity and Access Management en los servicios y en la aplicación | 58 | 13 | 0 | 71 |
+| Joaquin Cuba (`joacuba`) | Envío de correos con Resend, migraciones, conexión de la aplicación con la autenticación y despliegue | 44 | 13 | 3 | 60 |
+| Darnell Cuba (`darnell1910`) | Publicación de la aplicación en AWS Amplify Hosting | 0 | 5 | 0 | 5 |
+| José Santana (`JhosBY2005`) | Sin aspectos de implementación | 0 | 0 | 0 | 0 |
+| Juan Diego Flores (`YopoFlores`) | Sin aspectos de implementación | 0 | 0 | 0 | 0 |
+| **Total** | **Tres integrantes con commits** | **102** | **31** | **3** | **136** |
+
+El gráfico siguiente se construyó a partir de los commits de la sección 5.2.4.4, sin
+contar los commits de merge.
+
+<img src="assets/chapter-5/sprint-4-commits-by-member.svg" alt="Commits funcionales por integrante y repositorio durante el Sprint 4" style="width:100%; height:auto;"/>
+
+*Figura 5.66. Commits funcionales por integrante y repositorio durante el Sprint 4.*
+
+Los analíticos de GitHub muestran los commits del 13 al 30 de noviembre de 2026 en la
+rama `main`. Por eso en `hostera-platform` no incluyen el commit de `develop` del 12 de
+noviembre que actualiza los enlaces de las notas de versión, y en `hostera-frontend-wa`
+no incluyen los commits de `feature/amplify-hosting` de Darnell Cuba. En `hostera-landing-page` el periodo solo tiene los tres commits de Joaquin Cuba
+de la versión `v3.0.0`.
+
+<img src="assets/chapter-5/sprint-4-github-contributors-platform.png" alt="Analíticos de colaboradores de GitHub del repositorio hostera-platform durante el Sprint 4" style="width:100%; height:auto;"/>
+
+*Figura 5.67. Contribuciones por integrante en `hostera-platform` durante el Sprint 4, según los analíticos de GitHub.*
+
+<img src="assets/chapter-5/sprint-4-github-contributors-frontend.png" alt="Analíticos de colaboradores de GitHub del repositorio hostera-frontend-wa durante el Sprint 4" style="width:100%; height:auto;"/>
+
+*Figura 5.68. Contribuciones por integrante en `hostera-frontend-wa` durante el Sprint 4, según los analíticos de GitHub.*
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
@@ -6912,7 +6982,7 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 <img src="assets/chapter-5/validation-interview-diego-lopez.png" alt="Captura de la entrevista de validación con Diego López por Google Meet, con la Landing Page de Hostera en pantalla compartida" style="width:70%; height:auto;"/>
 
-*Figura 5.66. Entrevista de validación con Diego López (segmento 1) por Google Meet.*
+*Figura 5.69. Entrevista de validación con Diego López (segmento 1) por Google Meet.*
 
 **Contexto.** Diego trabaja en un hotel de una sola sede en Ate. Hoy las reservas se registran en una página web pequeña y el inventario de insumos como jabón y champú se anota en papel y después se pasa a digital. Estima que revisar el estado del hotel (inventario, faltantes de limpieza y reservas) le ocupa cerca de la mitad de su jornada.
 
@@ -6966,7 +7036,7 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 <img src="assets/chapter-5/validation-interview-joaquin-fierro.png" alt="Captura de la entrevista de validación con Joaquín Fierro por videollamada" style="width:70%; height:auto;"/>
 
-*Figura 5.67. Entrevista de validación con Joaquín Fierro por videollamada.*
+*Figura 5.70. Entrevista de validación con Joaquín Fierro por videollamada.*
 
 **Contexto.** Hoy las reservas llegan por WhatsApp, correo y Booking y se anotan en un Excel compartido; el almacén se lleva en un cuaderno, y las tarjetas de las habitaciones se graban con el programa de las cerraduras, que no se conecta con nada más. Trabaja desde una PC con Chrome en recepción y, fuera del hotel, desde el celular por WhatsApp. Conocer el estado del hotel le toma unos 40 minutos al día.
 
