@@ -6950,17 +6950,22 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 | Segmento  | Producto evaluado | Tareas asignadas al entrevistado                                                                                                              |
 | :--- |  :--- |:----------------------------------------------------------------------------------------------------------------------------------------------|
-|  hoteles independientes | Web Application | Es lunes temprano y no está en el hotel.Dígame cuántas llegadas hay hoy, qué porcentaje de ocupación tiene y cuántas habitaciones están libres.|
-|  hoteles independientes | Web Application |Un huésped llama para confirmar su reserva. Búsquela y dígame su estado y si ya pagó.» (dar el nombre de una reserva de prueba) |
+|  hoteles independientes | Landing Page | Describa qué ofrece Hostera, encuentre el plan y el precio adecuados para su hotel y pase a la aplicación. |
+|  hoteles independientes | Web Application | Es lunes temprano y no está en el hotel. Dígame cuántas llegadas hay hoy, qué porcentaje de ocupación tiene y cuántas habitaciones están libres.|
+|  hoteles independientes | Web Application |Un huésped llama para confirmar su reserva. Búsquela y dígame su estado y si ya pagó (se indica el nombre de una reserva de prueba). |
 |  hoteles independientes | Web Application |Una persona quiere una habitación doble para el próximo viernes, dos noches. Revise si hay disponibilidad y regístrele la reserva |
 |  hoteles independientes | Web Application |Quiere saber qué insumos están por acabarse. Luego registre que salió 1 caja de papel higiénico del almacén |
 |  hoteles independientes | Web Application |A un huésped se le perdió la tarjeta de su habitación. Revise qué credencial tenía y quién entró a esa habitación en los últimos días. |  
+|  pequeñas cadenas hoteleras | Landing Page | Describa qué ofrece Hostera, encuentre el plan y el precio adecuados para su cadena y pase a la aplicación. |
 |  pequeñas cadenas hoteleras | Web Application | Viendo la sede Cartagena 04 tiene que cambiar a monitorear Lima 01 sin salir de la sección en la que está                                     |
 |  pequeñas cadenas hoteleras | Web Application | Compare la ocupación y las llegadas de hoy entre las dos sedes                                                                                |
 |  pequeñas cadenas hoteleras | Web Application | Revise si la sede Lima 01 tiene algún insumo con stock crítico y en qué almacén está                                                          |
 |  pequeñas cadenas hoteleras | Web Application | En Lima 01 hay que dar acceso a un nuevo trabajador de limpieza. Emita su credencial y luego revise los últimos accesos registrados.          |
 |  pequeñas cadenas hoteleras | Web Application | Cambie el idioma de la aplicación a español                                                                                                   |
-**Metodología:** Sesiones de 30-40 minutos. Cada entrevistado recibió una guía con tareas específicas sobre el producto desplegado y se registraron sus apreciaciones sobre usabilidad, claridad y utilidad percibida. En la entrevista del segmento 1 con Diego López, la sesión fue guiada: el entrevistador compartió su pantalla con la cuenta de demostración de Arequipa 01, un hotel de una sola sede, y antes de cada clic el entrevistado dijo qué veía y dónde lo buscaría.
+
+Las tareas de la Web Application recorren los user flows de consulta del panorama operativo, búsqueda y registro de reservas, consulta de disponibilidad, control de inventario, consulta de credenciales y accesos, y cambio de idioma.
+
+**Desarrollo de las sesiones:** Sesiones de 30-40 minutos. Cada entrevistado recibió una guía con tareas específicas sobre el producto desplegado y se registraron sus apreciaciones sobre usabilidad, claridad y utilidad percibida. En la entrevista del segmento 1 con Diego López, la sesión fue guiada: el entrevistador compartió su pantalla con la cuenta de demostración de Arequipa 01, un hotel de una sola sede, y antes de cada clic el entrevistado dijo qué veía y dónde lo buscaría.
 
 ---
 ### 5.3.2. Registro de Entrevistas
@@ -7057,41 +7062,210 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-**Escala utilizada (criterio de evaluación):**
-- 1 = Cumplimiento muy bajo (requiere rediseño)
-- 2 = Cumplimiento bajo (requiere correcciones mayores)
-- 3 = Cumplimiento aceptable (requiere mejoras)
-- 4 = Cumplimiento bueno (ajustes menores)
-- 5 = Cumplimiento completo (sin observaciones críticas)
+La evaluación sigue el formato de UX Heuristics & Principles Evaluation para usabilidad,
+diseño inclusivo y arquitectura de información. Los problemas provienen de las sesiones
+de validación con Diego López y Joaquín Fierro registradas en la sección 5.3.2.
 
-| Heurística  | Hallazgo principal                          | Evidencia observada | Puntaje (1-5) |
-| :--- |:--------------------------------------------| :--- | :---: |
-|  Relación sistema–mundo real | Terminología alineada al negocio de hoteles | Entrevistados comprenden módulos sin capacitación previa | 5 |
-|  Consistencia y estándares | Coherencia visual entre landing y web app | Design system uniforme en colores, tipografía y navegación | 5 |
-|  Flexibilidad y eficiencia | Dashboard accesible desde navegador sin instalación | Acceso desde Chrome en desktop y móvil| 4 |
-|  Diseño estético y minimalista | Interfaz limpia orientada a datos operativos | Entrevistados no reportan sobrecarga visual | 5 | 
+| Campo | Valor |
+|---|---|
+| Carrera | Ingeniería de Software |
+| Curso | Aplicaciones Web |
+| Sección | 8150 |
+| Profesor | Velásquez Núñez, Ángel Augusto |
+| Auditor | Grafo Verde |
+| Clientes | Diego López y Joaquín Fierro |
 
-**Problemas observados en la entrevista con Diego López (segmento 1).** La severidad sigue la escala del formato de evaluación heurística del enunciado: 1 = cosmético, 2 = menor, 3 = mayor, 4 = catastrófico.
+**Site o app a evaluar.** Hostera: la Landing Page
+(https://1asi0730-2620-8150-grafoverde.github.io/hostera-landing-page/) y la Frontend Web
+Application (https://hostera-f4116.web.app/).
 
-| Problema | Heurística o principio | Severidad | Recomendación |
-| :--- | :--- | :---: | :--- |
-| «Explore Starter» del encabezado y de la portada lleva a la tarjeta del plan (`#starter`); desde la sección de precios el clic no produce un cambio visible, y el entrevistado esperaba entrar a la aplicación. | Visibilidad del estado del sistema | 2 | Que el botón del encabezado lleve a la aplicación, como el de la tarjeta del plan, o que su texto indique que muestra los planes. |
-| El plan Starter cubre hasta 10 habitaciones y Professional está pensado para cadenas; un hotel mediano de una sola sede no encuentra su plan. | Relación entre el sistema y el mundo real | 3 | Revisar los límites de los planes o agregar una opción para hoteles de una sede con más de 10 habitaciones. |
-| El ajuste de existencias se interpretó como un pedido al proveedor. | Relación entre el sistema y el mundo real | 2 | Nombrar la acción como registro de entradas y salidas, y explicar su efecto. |
-| La sección de ubicaciones de almacenamiento no fue clara hasta abrirla. | Reconocer antes que recordar (arquitectura de información) | 2 | Agregar una descripción corta o un ejemplo en la pestaña. |
-| La consulta de disponibilidad se buscó primero en Bookings y después en Rooms. | Consistencia y estándares | 2 | Ofrecer la consulta de disponibilidad también desde la creación de la reserva. |
-| El entrevistado esperaba una sección de reportes de incidencias de habitaciones, que aún no existe (US031 y US032 pasan al Sprint 4). | Flexibilidad y eficiencia de uso | 1 | Mantener los reportes en el Sprint 4 y aclarar en la Landing Page qué funciones están disponibles hoy. |
+**Tareas a evaluar.** El alcance de esta evaluación incluye la revisión de la usabilidad
+de las siguientes tareas:
 
-**Problemas observados en la entrevista con Joaquín Fierro.**
+1. Describir la propuesta de Hostera a partir de la Landing Page.
+2. Encontrar el plan y el precio adecuados para el hotel.
+3. Pasar de la Landing Page a la aplicación.
+4. Conocer el estado del hotel: llegadas, ocupación y habitaciones libres.
+5. Confirmar el estado y el pago de una reserva.
+6. Revisar la disponibilidad y registrar una reserva nueva.
+7. Identificar los insumos que se acaban y registrar un movimiento de inventario.
+8. Revisar la credencial de una tarjeta perdida y sus accesos.
+9. Cambiar el idioma de la aplicación.
 
-| Problema | Heurística o principio | Severidad | Recomendación |
-| :--- | :--- | :---: | :--- |
-| La Landing Page y la aplicación abren en inglés; el personal de recepción no siempre lo habla. | Diseño inclusivo | 3 | Abrir en español por defecto o según el idioma del navegador. |
-| La reserva no pide el documento de identidad ni la nacionalidad del huésped. | Relación entre el sistema y el mundo real | 3 | Agregar esos campos al registro de la reserva o del huésped. |
-| El término «Credentials» no se entendió al inicio. | Relación entre el sistema y el mundo real | 2 | Usar «tarjetas» o «llaves de acceso» en la interfaz en español. |
-| La sección de accesos le costó más que las demás. | Reconocer antes que recordar | 2 | Simplificar la vista de credenciales y mostrar primero las de huéspedes. |
-| La búsqueda de reservas no permite usar el número de documento. | Flexibilidad y eficiencia de uso | 2 | Buscar también por documento y por apellido. |
-| Pricing no dice si hay periodo de prueba ni aclara la moneda. | Ayuda y documentación | 1 | Indicar la moneda y las condiciones de prueba en cada plan. |
+No están incluidas en esta versión de la evaluación las siguientes tareas:
+
+1. Registrar una cuenta nueva.
+2. Registrar pagos, el check-in y el check-out de una reserva.
+3. Emitir credenciales de personal.
+4. Consultar reportes operativos, que todavía no están disponibles.
+
+**Escala de severidad.** Los errores se puntúan con la siguiente escala de severidad:
+
+| Nivel | Descripción |
+|:---:|---|
+| 1 | Problema superficial: puede ser fácilmente superado por el usuario u ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| 2 | Problema menor: puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja para resolverlo de cara al siguiente release. |
+| 3 | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlo. Es importante que sea corregido y se le debe asignar una prioridad alta. |
+| 4 | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+
+**Tabla resumen.**
+
+| N.º | Problema | Escala de severidad | Heurística o principio violado |
+|:---:|---|:---:|---|
+| 1 | «Explore Starter» del encabezado no lleva a la aplicación | 2 | Usability: Visibilidad del estado del sistema |
+| 2 | No hay un plan para un hotel de una sede con más de 10 habitaciones | 3 | Usability: Relación entre el sistema y el mundo real |
+| 3 | El ajuste de existencias se confunde con un pedido al proveedor | 2 | Usability: Relación entre el sistema y el mundo real |
+| 4 | Las ubicaciones de almacenamiento no se entienden antes de abrirlas | 2 | Information Architecture: Reconocer antes que recordar |
+| 5 | La disponibilidad se busca primero en Bookings | 2 | Usability: Consistencia y estándares |
+| 6 | No existe una sección de reportes de incidencias de habitaciones | 1 | Usability: Flexibilidad y eficiencia de uso |
+| 7 | La Landing Page y la aplicación abren en inglés | 3 | Inclusive Design: Diseño inclusivo |
+| 8 | La reserva no pide el documento ni la nacionalidad del huésped | 3 | Usability: Relación entre el sistema y el mundo real |
+| 9 | El término «Credentials» no se entiende | 2 | Usability: Relación entre el sistema y el mundo real |
+| 10 | La sección de accesos cuesta más que las demás | 2 | Usability: Reconocer antes que recordar |
+| 11 | La búsqueda de reservas no acepta el número de documento | 2 | Usability: Flexibilidad y eficiencia de uso |
+| 12 | Pricing no indica el periodo de prueba ni la moneda | 1 | Usability: Ayuda y documentación |
+
+**Descripción de problemas.**
+
+**PROBLEMA #1: «Explore Starter» del encabezado no lleva a la aplicación**
+
+Severidad: 2
+
+Heurística violada: Usability: Visibilidad del estado del sistema
+
+Problema: «Explore Starter» del encabezado y de la portada lleva a la tarjeta del plan (`#starter`); desde la sección de precios el clic no produce un cambio visible, y el entrevistado esperaba entrar a la aplicación. Se observó en la sesión con Diego López.
+
+<img src="assets/chapter-5/validation-landing-pricing.png" alt="Sección Pricing de la Landing Page publicada, con los planes y el botón «Explore Starter» del encabezado" style="width:100%; height:auto;"/>
+
+*Figura 5.71. Sección Pricing de la Landing Page, con el botón «Explore Starter» del encabezado y el límite de 10 habitaciones del plan Starter.*
+
+Recomendación: Que el botón del encabezado lleve a la aplicación, como el de la tarjeta del plan, o que su texto indique que muestra los planes.
+
+**PROBLEMA #2: No hay un plan para un hotel de una sede con más de 10 habitaciones**
+
+Severidad: 3
+
+Heurística violada: Usability: Relación entre el sistema y el mundo real
+
+Problema: El plan Starter cubre hasta 10 habitaciones y Professional está pensado para cadenas; un hotel mediano de una sola sede no encuentra su plan. Se observó en la sesión con Diego López. La Figura 5.71 muestra la vista correspondiente.
+
+Recomendación: Revisar los límites de los planes o agregar una opción para hoteles de una sede con más de 10 habitaciones.
+
+**PROBLEMA #3: El ajuste de existencias se confunde con un pedido al proveedor**
+
+Severidad: 2
+
+Heurística violada: Usability: Relación entre el sistema y el mundo real
+
+Problema: El ajuste de existencias se interpretó como un pedido al proveedor. Se observó en la sesión con Diego López.
+
+<img src="assets/chapter-5/validation-inventory-items.png" alt="Listado de artículos de inventario con las acciones de ajuste de existencias" style="width:100%; height:auto;"/>
+
+*Figura 5.72. Artículos de inventario con la acción de ajuste de existencias en la columna Actions.*
+
+Recomendación: Nombrar la acción como registro de entradas y salidas, y explicar su efecto.
+
+**PROBLEMA #4: Las ubicaciones de almacenamiento no se entienden antes de abrirlas**
+
+Severidad: 2
+
+Heurística violada: Information Architecture: Reconocer antes que recordar
+
+Problema: La sección de ubicaciones de almacenamiento no fue clara hasta abrirla. Se observó en la sesión con Diego López.
+
+<img src="assets/chapter-5/validation-storage-locations.png" alt="Pestaña de ubicaciones de almacenamiento del inventario" style="width:100%; height:auto;"/>
+
+*Figura 5.73. Pestaña Storage locations del inventario.*
+
+Recomendación: Agregar una descripción corta o un ejemplo en la pestaña.
+
+**PROBLEMA #5: La disponibilidad se busca primero en Bookings**
+
+Severidad: 2
+
+Heurística violada: Usability: Consistencia y estándares
+
+Problema: La consulta de disponibilidad se buscó primero en Bookings y después en Rooms. Se observó en la sesión con Diego López.
+
+Recomendación: Ofrecer la consulta de disponibilidad también desde la creación de la reserva.
+
+**PROBLEMA #6: No existe una sección de reportes de incidencias de habitaciones**
+
+Severidad: 1
+
+Heurística violada: Usability: Flexibilidad y eficiencia de uso
+
+Problema: El entrevistado esperaba una sección de reportes de incidencias de habitaciones, que aún no existe (US031 y US032 pasan al Sprint 4). Se observó en la sesión con Diego López.
+
+Recomendación: Mantener los reportes en el Sprint 4 y aclarar en la Landing Page qué funciones están disponibles hoy.
+
+**PROBLEMA #7: La Landing Page y la aplicación abren en inglés**
+
+Severidad: 3
+
+Heurística violada: Inclusive Design: Diseño inclusivo
+
+Problema: La Landing Page y la aplicación abren en inglés; el personal de recepción no siempre lo habla. Se observó en la sesión con Joaquín Fierro. La Figura 5.56 muestra la vista correspondiente.
+
+Recomendación: Abrir en español por defecto o según el idioma del navegador.
+
+**PROBLEMA #8: La reserva no pide el documento ni la nacionalidad del huésped**
+
+Severidad: 3
+
+Heurística violada: Usability: Relación entre el sistema y el mundo real
+
+Problema: La reserva no pide el documento de identidad ni la nacionalidad del huésped. Se observó en la sesión con Joaquín Fierro.
+
+<img src="assets/chapter-5/validation-new-booking.png" alt="Formulario de nueva reserva sin campos de documento ni nacionalidad del huésped" style="width:100%; height:auto;"/>
+
+*Figura 5.74. Formulario de nueva reserva, que pide nombre, correo, teléfono e idioma del huésped, sin documento ni nacionalidad.*
+
+Recomendación: Agregar esos campos al registro de la reserva o del huésped.
+
+**PROBLEMA #9: El término «Credentials» no se entiende**
+
+Severidad: 2
+
+Heurística violada: Usability: Relación entre el sistema y el mundo real
+
+Problema: El término «Credentials» no se entendió al inicio. Se observó en la sesión con Joaquín Fierro.
+
+<img src="assets/chapter-5/validation-access-control.png" alt="Listado de credenciales de Access Control con la columna Credential" style="width:100%; height:auto;"/>
+
+*Figura 5.75. Vista Access control, con las credenciales de huéspedes y de personal en una misma lista.*
+
+Recomendación: Usar «tarjetas» o «llaves de acceso» en la interfaz en español.
+
+**PROBLEMA #10: La sección de accesos cuesta más que las demás**
+
+Severidad: 2
+
+Heurística violada: Usability: Reconocer antes que recordar
+
+Problema: La sección de accesos le costó más que las demás. Se observó en la sesión con Joaquín Fierro. La Figura 5.75 muestra la vista correspondiente.
+
+Recomendación: Simplificar la vista de credenciales y mostrar primero las de huéspedes.
+
+**PROBLEMA #11: La búsqueda de reservas no acepta el número de documento**
+
+Severidad: 2
+
+Heurística violada: Usability: Flexibilidad y eficiencia de uso
+
+Problema: La búsqueda de reservas no permite usar el número de documento. Se observó en la sesión con Joaquín Fierro.
+
+Recomendación: Buscar también por documento y por apellido.
+
+**PROBLEMA #12: Pricing no indica el periodo de prueba ni la moneda**
+
+Severidad: 1
+
+Heurística violada: Usability: Ayuda y documentación
+
+Problema: Pricing no dice si hay periodo de prueba ni aclara la moneda. Se observó en la sesión con Joaquín Fierro. La Figura 5.71 muestra la vista correspondiente.
+
+Recomendación: Indicar la moneda y las condiciones de prueba en cada plan.
 
 ## 5.4. Video About-the-Product
 
