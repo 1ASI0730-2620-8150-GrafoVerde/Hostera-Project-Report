@@ -7057,6 +7057,10 @@ Las tareas de la Web Application recorren los user flows de consulta del panoram
 | **Duración** | 26 min                         |
 | **Productos evaluados** | Landing Page + Web Application |
 
+<img src="assets/chapter-5/validation-interview-wilson.png" alt="Captura de la entrevista de validación con Wilson Zapata por videollamada" style="width:70%; height:auto;"/>
+
+*Figura 5.71. Entrevista de validación con Wilson Zapata por videollamada.*
+
 | Campo | Entrevistado |
 | :--- |:-------------------------------|
 | **Nombres y apellidos** | Otto Cuba |
@@ -7066,6 +7070,10 @@ Las tareas de la Web Application recorren los user flows de consulta del panoram
 | **Duración** | 36 min |
 | **Productos evaluados** | Landing Page + Web Application |
 | **URL de la entrevista** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410105_upc_edu_pe/IQC-8Xgh2hOjQoTtTs1t9EoWAWZdUBxQvZ3IMSoXAbG4FTg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8QZyxe |
+
+<img src="assets/chapter-5/validation-interview-OttoCuba.png" alt="Captura de la entrevista de validación con Otto Cuba por videollamada" style="width:70%; height:auto;"/>
+
+*Figura 5.71. Entrevista de validación con Otto Cuba por videollamada.*
 
 | Campo | Entrevistado |
 | :--- | :--- |
