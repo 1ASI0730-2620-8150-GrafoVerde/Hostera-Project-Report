@@ -7591,7 +7591,7 @@ World Wide Web Consortium. (2024). _Web Content Accessibility Guidelines (WCAG) 
 - **AV1, Sprint Review, semana 4.** Exposición del informe y revisión del Sprint 1. https://l1nq.com/7yn551a.
 - **TB1, Stage Review, semana 7.** Exposición del informe y revisión del Sprint 2. https://sl1nk.com/j1scqis.
 - **AV2, Sprint Review, semana 12.** Exposición del informe y revisión del Sprint 3. https://l1nq.com/rulqky5.
-- **TB2, Stage Review, semana 15.** Exposición del informe y revisión del Sprint 4. https://l1nq.com/rulqky5 .
+- **TB2, Stage Review, semana 15.** Exposición del informe y revisión del Sprint 4. https://sl1nk.com/rhwkq2x .
 
 <div style="page-break-before: always;"></div>
 
