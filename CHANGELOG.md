@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 
 - Added the PDF of the report, `report.pdf`, to the repository.
 - Added the segment 1 validation interview with Diego López to section 5.3.2, with its task results, rating and video link, and the problems it revealed, with their severity, to section 5.3.3.
+- Added the segment 2 validation interview conducted by Darnell Cuba with Joaquín Fierro to section 5.3.2, and the problems it revealed, with their severity, to section 5.3.3.
 
 ### Changed
 
