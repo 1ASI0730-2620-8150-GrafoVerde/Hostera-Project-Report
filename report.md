@@ -6444,24 +6444,21 @@ Las stories `TS001`, `TS002`, `TS003`y `US009`  se retoman para implementar el b
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
-En el Sprint 3 cada aspecto corresponde a un bounded context de los RESTful Web
-Services, junto con su conexión desde la Frontend Web Application, más la base
-compartida de los servicios, la integración con el servicio externo de correo, el
-despliegue con su documentación y los entregables de validación y de la Landing Page.
-La matriz se definió en el Sprint Planning 3 a partir de la asignación de tareas del
-Sprint Backlog 3: el líder de cada aspecto es quien concentra sus tareas e integra su
+En el Sprint 4  se enfoca en implementar el bounded context de IAM para permitir la autenticación en la aplicacion web, desarrollando sus componentes en los RESTful Web
+Services, junto con su conexión a la Frontend Web Application, más la integración con el servicio externo de correo.
+La matriz se definió en el Sprint Planning 4 a partir de la asignación de tareas del
+Sprint Backlog 4: el líder de cada aspecto es quien concentra sus tareas e integra su
 rama en `develop`, y el colaborador revisa esa rama y apoya en las pruebas.
 
 En la matriz Leadership-and-Collaboration (LACX), `L` representa al líder del aspecto,
 `C` a un colaborador y `N/A` indica que el integrante no participa en ese aspecto.
 
-| Team Member | GitHub Username | Shared Foundation | Bookings | Email Integration | Rooms | Inventory | Access Control | Operational Overview | Deployment and Documentation | Validation and Landing Page |
-| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Cuba Pareja, Joaquin Antonio | `joacuba` | C | L | L | N/A | N/A | N/A | C | L | N/A |
-| Cuba Vega, Darnell Yadir | `darnell1910` | N/A | N/A | N/A | N/A | L | N/A | N/A | N/A | L |
-| Condori Urviola, Mateo Sebastián | `BeyaminUv` | L | N/A | C | L | C | N/A | N/A | C | N/A |
-| Flores Rios, Juan Diego | `YopoFlores` | N/A | C | N/A | N/A | N/A | C | L | N/A | C |
-| Santana Luna, José Antonio | `JhosBY2005` | N/A | C | N/A | C | N/A | L | N/A | N/A | N/A |
+| Team Member                      | GitHub Username | Backend Finalization | Frontend Integration | Email Integration | Services Documentation | Deployment and Documentation |     
+|----------------------------------| --- |:--------------------:|:--------------------:|:-----------------:|:----------------------:|:----------------------------:| 
+| Cuba Pareja, Joaquin Antonio     | `joacuba` |          L           |          C           |         L         |           C            |              L               |   
+| Cuba Vega, Darnell Yadir         | `darnell1910` |         N/A          |         N/A          |        N/A        |           C            |             N/A              |    
+| Condori Urviola, Mateo Sebastián | `BeyaminUv` |          C           |          L           |        N/A        |           L            |             N/A              |
+| Santana Luna, José Antonio       | `JhosBY2005` |         N/A          |         N/A          |        N/A        |           C            |             N/A              |  
 
 
 ## 5.3. Validation Interviews
