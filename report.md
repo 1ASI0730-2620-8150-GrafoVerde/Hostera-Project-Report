@@ -47,6 +47,7 @@
 
 | Versión |   Fecha    | Autor(es)                                                                                         | Descripción de cambios                                                                                                                                                                  |
 | :-----: | :--------: | :------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  0.9.0  | 30/11/2026 | Joaquin Cuba (`joacuba`)<br>Mateo Condori (`BeyaminUv`)<br>José Antonio Santana Luna (`JhosBY2005`) | Versión de TB2. Se agregó la evidencia del Sprint 4: el Sprint Planning 4, el Sprint Backlog 4, el desarrollo, la ejecución, la documentación de los servicios de IAM, el despliegue en Render, Firebase, GitHub Pages y AWS, y la colaboración del equipo. Se agregaron las entrevistas de validación con Diego López y Joaquín Fierro, la evaluación heurística en el formato del enunciado, los videos About-the-Product y About-the-Team, y las entradas de TB2 del Student Outcome y de los Collaboration Insights. Se actualizaron las conclusiones, se citaron todas las referencias, se corrigió la numeración de figuras y se agregó el PDF del informe al repositorio. |
 |  0.8.0  | 13/11/2026 | Mateo Condori (`BeyaminUv`)<br>Darnell Cuba (`darnell1910`) | Se agregaron las Validation Interviews con el diseño de las entrevistas y las tareas por segmento, el registro de las entrevistas con Wilson Zapata y Otto Cuba y la evaluación según heurísticas, y la sección del Video About-the-Product. |
 |  0.7.0  | 12/11/2026 | Joaquin Cuba (`joacuba`)<br>José Antonio Santana Luna (`JhosBY2005`)<br>Darnell Cuba (`darnell1910`)<br>Mateo Condori (`BeyaminUv`)<br>Juan Diego Flores Rios (`YopoFlores`) | Versión de AV2. Se agregó la evidencia del Sprint 3: el desarrollo, la ejecución, la documentación de servicios y el despliegue de los RESTful Web Services en Render con MySQL en Aiven, la versión `v2.0.0` de la Frontend Web Application conectada a ellos y la colaboración del equipo; se completó el Sprint Backlog 3 y se actualizaron el Project Report Collaboration Insights, el Student Outcome, las conclusiones y los anexos. |
 |  0.6.0  | 28/10/2026 | José Antonio Santana Luna (`JhosBY2005`) | Se agregó el Sprint 3 con el Sprint Planning 3, la matriz de líderes y colaboradores y el Sprint Backlog 3, y la technical story `TS018` en el Product Backlog. |
@@ -180,15 +181,15 @@ panorama operativo, como muestra la sección 5.2.3.8.
 
 Durante TB2 el informe siguió trabajándose en ramas de funcionalidad integradas en
 `develop` con Git Flow y mensajes Conventional Commits. Entre el 13 y el 30 de noviembre
-de 2026 se registraron 35 commits sin contar los de merge, y cuatro integrantes aportaron
+de 2026, hasta la versión `0.9.0`, se registraron 47 commits sin contar los de merge, y cuatro integrantes aportaron
 al informe. El trabajo se concentró en el Sprint 4, las Validation Interviews y la
 publicación de las versiones del informe.
 
 | Integrante | Aportes al informe en TB2 | Commits |
 |---|---|---:|
-| Joaquin Cuba (`joacuba`) | Versiones `0.7.0` a `0.8.0` del informe y ajuste de las tablas del PDF; PDF del informe en el repositorio; Sprint Backlog 4 y evidencia de desarrollo, ejecución, documentación de servicios, despliegue y colaboración del Sprint 4; formato de evaluación heurística de la validación; Student Outcome y colaboración en el informe de TB2. | 15 |
-| Mateo Condori (`BeyaminUv`) | Sprint Planning 4 y matriz de líderes y colaboradores; diseño de las Validation Interviews, tareas por segmento y primeros hallazgos heurísticos; enlaces de los videos About-the-Product, About-the-Team y de navegación del Sprint 4. | 15 |
-| José Santana (`JhosBY2005`) | Registro de las entrevistas de validación con Diego López y Joaquín Fierro, la sesión guiada del segmento 1 y la corrección del hallazgo sobre «Explore Starter». | 4 |
+| Joaquin Cuba (`joacuba`) | Versiones `0.7.0` a `0.9.0` del informe y ajuste de las tablas del PDF; PDF del informe en el repositorio; Sprint Backlog 4 y evidencia de desarrollo, ejecución, documentación de servicios, despliegue y colaboración del Sprint 4; formato de evaluación heurística de la validación; Student Outcome y colaboración en el informe de TB2; corrección de la numeración de figuras. | 18 |
+| Mateo Condori (`BeyaminUv`) | Sprint Planning 4 y matriz de líderes y colaboradores; diseño de las Validation Interviews, tareas por segmento y primeros hallazgos heurísticos; enlaces de los videos About-the-Product, About-the-Team y de navegación del Sprint 4; configuración del despliegue en AWS, capturas de las entrevistas con Wilson Zapata y Otto Cuba, entradas TB2 de Darnell Cuba en el Student Outcome y enlace de la exposición de TB2. | 23 |
+| José Santana (`JhosBY2005`) | Registro de las entrevistas de validación con Diego López y Joaquín Fierro, la sesión guiada del segmento 1 y la corrección del hallazgo sobre «Explore Starter»; revisión final del informe de TB2, con las citas de la bibliografía, los enlaces de commits del inventario, los videos About-the-Product y About-the-Team y sus entradas TB2 en el Student Outcome. | 5 |
 | Darnell Cuba (`darnell1910`) | Registro de la entrevista de validación con Otto Cuba. | 1 |
 | Juan Diego Flores (`YopoFlores`) | Sin commits en el informe durante TB2. | 0 |
 

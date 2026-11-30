@@ -6,23 +6,36 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-11-30
+
 ### Added
 
+- Added section 5.2.4 for Sprint 4 with the Sprint Planning 4, its goal, the committed stories for Identity and Access Management and email notifications, and the new stories in the backlog.
+- Added the Sprint Backlog 4, with the 16 completed tasks and their hours.
+- Added the Sprint 4 development evidence with its 136 commits across the services, the application and the Landing Page.
+- Added the Sprint 4 execution evidence with captures of sign-in, sign-up, the operational overview of each organization and the account menu.
+- Added the Sprint 4 services documentation with the IAM endpoints, their Scalar captures and checks against the deployed service.
+- Added the Sprint 4 deployment evidence with the releases of the services, the application and the Landing Page, and the AWS deployments of the application on Amplify and of the services on Amazon ECS.
+- Added the Sprint 4 team collaboration insights with the commits per member and repository, a chart and the GitHub contributor analytics.
+- Added the segment 1 validation interview with Diego López and the segment 2 validation interview conducted by Darnell Cuba with Joaquín Fierro to section 5.3.2, with the captures of the interviews with Wilson Zapata and Otto Cuba.
+- Added the TB2 entries of the Student Outcome and the TB2 subsection of the Project Report Collaboration Insights.
 - Completed section 5.4 Video About-the-Product and the Video About-the-Team section with their summary, sequence of sections with start times, a representative frame and the links to the published and embedded versions.
-- Added the TB2 entries of José Antonio Santana Luna to the Student Outcome.
 - Added the PDF of the report, `report.pdf`, to the repository.
-- Added the segment 1 validation interview with Diego López to section 5.3.2, with its task results, rating and video link, and the problems it revealed, with their severity, to section 5.3.3.
-- Added the segment 2 validation interview conducted by Darnell Cuba with Joaquín Fierro to section 5.3.2, and the problems it revealed, with their severity, to section 5.3.3.
 
 ### Changed
 
+- Rewrote the heuristic evaluation of section 5.3.3 in the format of the statement, with the evaluated and excluded tasks, the severity scale, the summary table and the description of each problem.
+- Brought the conclusions up to the close of TB2, with the Sprint 4 results, the validation evidence of each hypothesis and the reordered roadmap.
 - The PDF build optimizes the embedded images and limits them to 200 dpi, which reduces the PDF from 87 MB to 24 MB without visible loss of quality.
 
 ### Fixed
 
+- Fixed the Sprint 4 entries of the table of contents.
 - Replaced five commit links of the Inventory services evidence that pointed to the history of `hostera-platform` before it was rewritten.
 - Cited in the text every reference of the bibliography that had no in-text citation.
 - Moved the validation interview with Otto Cuba to segment 1 and aligned the age and district of Wilson Zapata with the needfinding record.
+- Renumbered the validation and video figures, which repeated the numbers 5.58 and 5.71.
+- Kept short table rows on a single page of the PDF.
 
 ## [0.8.0] - 2026-11-13
 
