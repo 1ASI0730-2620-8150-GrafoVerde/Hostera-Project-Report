@@ -295,6 +295,7 @@ panorama operativo, como muestra la sección 5.2.3.8.
     - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
     - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
     - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+    - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
 - [5.3. Validation Interviews](#53-validation-interviews)
   - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
   - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -6738,6 +6739,50 @@ Page, sin los commits de merge.
 | [hostera-landing-page](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page) | `feature/video-sections` | [`0aa055f`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page/commit/0aa055f89f9977efc9fa6d89900376a9f351bb83) | `feat(media): serve the product and team videos from the site` | The SharePoint embeds redirect to the UPC Microsoft login, which refuses to load inside an iframe, so visitors saw a broken frame. Ship both clips as 720p H.264 files with faststart and a poster frame instead. They download only when the visitor presses play. The play control becomes a compact pill with the title and length, so it no longer covers the text in the poster. | 2026-11-13 |
 | [hostera-landing-page](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page) | `release/3.0.0` | [`bd1c25e`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page/commit/bd1c25e72830ed0a28502092d53c38ca7776a3e3) | `docs(release): prepare changelog for 3.0.0` | Sin cuerpo | 2026-11-13 |
 
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+En el Sprint 4 los RESTful Web Services agregan los endpoints de Identity and Access
+Management. La documentación se genera con OpenAPI a partir de los controladores y se
+publica con Scalar en https://hostera-platform.onrender.com/scalar/v1. Desde esta versión,
+la referencia declara el esquema de seguridad `Bearer`, que recibe el token que devuelve
+el inicio de sesión, y marca con *Auth Required* cada endpoint que lo exige. Todos los
+endpoints de los demás bounded contexts requieren ese token y solo devuelven datos de las
+propiedades de la organización del usuario.
+
+**Identity and Access Management.** El registro y el inicio de sesión son los únicos
+endpoints que no requieren token. Los errores se responden con problem details y un código
+propio del contexto, por ejemplo `InvalidCredentials` con `401 Unauthorized` o
+`UsernameAlreadyTaken` con `409 Conflict`.
+
+| Endpoint | Acciones / verbo HTTP | Sintaxis de llamada | Parámetros | Respuesta |
+|---|---|---|---|---|
+| `/api/v1/authentication/sign-in` | `POST` | `POST /api/v1/authentication/sign-in` | `username` y `password` en el cuerpo. | El usuario con su `id`, `username`, `fullName`, `role`, `organizationId` y el `token` para las siguientes peticiones. `401 Unauthorized` con `InvalidCredentials` si el usuario o la contraseña no son correctos. |
+| `/api/v1/authentication/sign-up` | `POST` | `POST /api/v1/authentication/sign-up` | `username`, `password` de 8 a 64 caracteres y `fullName` de 2 a 100 caracteres en el cuerpo. | `201 Created` con el usuario, que inicia una organización nueva con el rol `OperationsManager`. `400 Bad Request` si falta un campo y `409 Conflict` con `UsernameAlreadyTaken` si el nombre de usuario ya existe. |
+| `/api/v1/users` | `GET` | `GET /api/v1/users` | Token en la cabecera `Authorization`. | Los usuarios de la organización del usuario que inició sesión, ordenados por nombre de usuario. `401 Unauthorized` con `AuthenticationRequired` si falta el token. |
+| `/api/v1/users/{userId}` | `GET` | `GET /api/v1/users/1` | `userId` en la ruta y token en la cabecera `Authorization`. | El usuario. `404 Not Found` con `UserNotFound` si no existe o pertenece a otra organización. |
+
+<img src="assets/chapter-5/sprint-4-scalar-authentication.png" alt="Documentación de los endpoints de autenticación en Scalar, con el inicio de sesión y su respuesta" style="width:100%; height:auto;"/>
+
+*Figura 5.56. Endpoints de autenticación documentados con OpenAPI y publicados en Scalar.*
+
+<img src="assets/chapter-5/sprint-4-scalar-users.png" alt="Documentación de los endpoints de usuarios en Scalar, con el requisito de token" style="width:100%; height:auto;"/>
+
+*Figura 5.57. Endpoints de registro y de usuarios documentados con OpenAPI y publicados en Scalar.*
+
+Los endpoints se probaron contra el servicio publicado con las cuentas de demostración.
+`demo.hostera` inició sesión y recibió su token, y con una contraseña incorrecta el
+servicio respondió `401` con `InvalidCredentials`. Una consulta a `/api/v1/properties`
+sin token respondió `401` con `AuthenticationRequired`. Con su token, `demo.hostera`
+recibió Cartagena 04 y Lima 01, y `demo.arequipa`, de la segunda organización, solo
+Arequipa 01; al pedir las reservas de Cartagena 04 con el token de `demo.arequipa`, el
+servicio respondió `404` con `PropertyNotFound`. El registro respondió `400` sin campos
+y `409` con un nombre de usuario existente.
+
+El envío de correos de confirmación no agrega endpoints. Cuando
+`POST /api/v1/properties/{propertyId}/bookings` registra una reserva, el servicio envía
+el correo al `guestEmail` de la reserva en el idioma de `preferredLanguage`, a través de
+Resend.
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
@@ -6779,7 +6824,7 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 <img src="assets/chapter-5/validation-interview-diego-lopez.png" alt="Captura de la entrevista de validación con Diego López por Google Meet, con la Landing Page de Hostera en pantalla compartida" style="width:70%; height:auto;"/>
 
-*Figura 5.56. Entrevista de validación con Diego López (segmento 1) por Google Meet.*
+*Figura 5.58. Entrevista de validación con Diego López (segmento 1) por Google Meet.*
 
 **Contexto.** Diego trabaja en un hotel de una sola sede en Ate. Hoy las reservas se registran en una página web pequeña y el inventario de insumos como jabón y champú se anota en papel y después se pasa a digital. Estima que revisar el estado del hotel (inventario, faltantes de limpieza y reservas) le ocupa cerca de la mitad de su jornada.
 
@@ -6833,7 +6878,7 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 <img src="assets/chapter-5/validation-interview-joaquin-fierro.png" alt="Captura de la entrevista de validación con Joaquín Fierro por videollamada" style="width:70%; height:auto;"/>
 
-*Figura 5.57. Entrevista de validación con Joaquín Fierro por videollamada.*
+*Figura 5.59. Entrevista de validación con Joaquín Fierro por videollamada.*
 
 **Contexto.** Hoy las reservas llegan por WhatsApp, correo y Booking y se anotan en un Excel compartido; el almacén se lleva en un cuaderno, y las tarjetas de las habitaciones se graban con el programa de las cerraduras, que no se conecta con nada más. Trabaja desde una PC con Chrome en recepción y, fuera del hotel, desde el celular por WhatsApp. Conocer el estado del hotel le toma unos 40 minutos al día.
 
