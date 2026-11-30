@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 
 ### Added
 
+- Completed section 5.4 Video About-the-Product and the Video About-the-Team section with their summary, sequence of sections with start times, a representative frame and the links to the published and embedded versions.
+- Added the TB2 entries of José Antonio Santana Luna to the Student Outcome.
 - Added the PDF of the report, `report.pdf`, to the repository.
 - Added the segment 1 validation interview with Diego López to section 5.3.2, with its task results, rating and video link, and the problems it revealed, with their severity, to section 5.3.3.
 - Added the segment 2 validation interview conducted by Darnell Cuba with Joaquín Fierro to section 5.3.2, and the problems it revealed, with their severity, to section 5.3.3.
@@ -15,6 +17,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ### Changed
 
 - The PDF build optimizes the embedded images and limits them to 200 dpi, which reduces the PDF from 87 MB to 24 MB without visible loss of quality.
+
+### Fixed
+
+- Replaced five commit links of the Inventory services evidence that pointed to the history of `hostera-platform` before it was rewritten.
+- Cited in the text every reference of the bibliography that had no in-text citation.
+- Moved the validation interview with Otto Cuba to segment 1 and aligned the age and district of Wilson Zapata with the needfinding record.
 
 ## [0.8.0] - 2026-11-13
 
