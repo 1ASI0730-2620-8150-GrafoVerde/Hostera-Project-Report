@@ -6462,7 +6462,7 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 |  pequeñas cadenas hoteleras | Web Application | Revise si la sede Lima 01 tiene algún insumo con stock crítico y en qué almacén está                                                          |
 |  pequeñas cadenas hoteleras | Web Application | En Lima 01 hay que dar acceso a un nuevo trabajador de limpieza. Emita su credencial y luego revise los últimos accesos registrados.          |
 |  pequeñas cadenas hoteleras | Web Application | Cambie el idioma de la aplicación a español                                                                                                   |
-**Metodología:** Sesiones de 30-40 minutos. Cada entrevistado recibió una guía con tareas específicas sobre el producto desplegado y se registraron sus apreciaciones sobre usabilidad, claridad y utilidad percibida.
+**Metodología:** Sesiones de 30-40 minutos. Cada entrevistado recibió una guía con tareas específicas sobre el producto desplegado y se registraron sus apreciaciones sobre usabilidad, claridad y utilidad percibida. En la entrevista del segmento 1 con Diego López, la sesión fue guiada: el entrevistador compartió su pantalla con la cuenta de demostración de Arequipa 01, un hotel de una sola sede, y antes de cada clic el entrevistado dijo qué veía y dónde lo buscaría.
 
 ---
 ### 5.3.2. Registro de Entrevistas
