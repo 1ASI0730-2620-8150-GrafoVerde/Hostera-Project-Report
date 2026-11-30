@@ -7147,7 +7147,7 @@ World Wide Web Consortium. (2024). _Web Content Accessibility Guidelines (WCAG) 
 - **AV1, Sprint Review, semana 4.** Exposición del informe y revisión del Sprint 1. https://l1nq.com/7yn551a.
 - **TB1, Stage Review, semana 7.** Exposición del informe y revisión del Sprint 2. https://sl1nk.com/j1scqis.
 - **AV2, Sprint Review, semana 12.** Exposición del informe y revisión del Sprint 3. https://l1nq.com/rulqky5.
-- **TB2, Stage Review, semana 15.** Exposición del informe y revisión del Sprint 4.
+- **TB2, Stage Review, semana 15.** Exposición del informe y revisión del Sprint 4. https://l1nq.com/rulqky5 .
 
 <div style="page-break-before: always;"></div>
 
@@ -7163,5 +7163,6 @@ World Wide Web Consortium. (2024). _Web Content Accessibility Guidelines (WCAG) 
 - **RESTful Web Services desplegados (referencia de la API en Scalar).** https://hostera-platform.onrender.com/scalar/v1
 - **Landing Page desplegada.** https://1asi0730-2620-8150-grafoverde.github.io/hostera-landing-page/
 - **Video de navegación del Sprint 2 (Landing Page y Frontend Web Application, 5:19).** https://upcedupe-my.sharepoint.com/personal/u202410105_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202410105_upc_edu_pe%2FDocuments%2F2026-10-06%2022-29-15%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ee514020b-9142-4cb3-81b9-f525e7d44f1c
+- **Video de navegación del Sprint 4 (Landing Page y Frontend Web Application).** https://l1nq.com/hfe5hwm
 - **Board de seguimiento.** https://jqcuba.youtrack.cloud/projects/US/agiles/204-1/218-5
 - **Prototipo de Web Application.** https://www.figma.com/design/3KIDTsjWUCaBv93Xa1jxOI/Hostera-%C2%B7-Web-Application-Prototypes
