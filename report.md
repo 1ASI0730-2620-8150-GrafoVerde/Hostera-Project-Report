@@ -295,7 +295,9 @@ panorama operativo, como muestra la sección 5.2.3.8.
     - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
     - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
     - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+    - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
     - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+    - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
 - [5.3. Validation Interviews](#53-validation-interviews)
   - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
   - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -6739,6 +6741,49 @@ Page, sin los commits de merge.
 | [hostera-landing-page](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page) | `feature/video-sections` | [`0aa055f`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page/commit/0aa055f89f9977efc9fa6d89900376a9f351bb83) | `feat(media): serve the product and team videos from the site` | The SharePoint embeds redirect to the UPC Microsoft login, which refuses to load inside an iframe, so visitors saw a broken frame. Ship both clips as 720p H.264 files with faststart and a poster frame instead. They download only when the visitor presses play. The play control becomes a compact pill with the title and length, so it no longer covers the text in the poster. | 2026-11-13 |
 | [hostera-landing-page](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page) | `release/3.0.0` | [`bd1c25e`](https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page/commit/bd1c25e72830ed0a28502092d53c38ca7776a3e3) | `docs(release): prepare changelog for 3.0.0` | Sin cuerpo | 2026-11-13 |
 
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En el Sprint 4 la Frontend Web Application exige iniciar sesión antes de abrir cualquier
+espacio de trabajo y solo muestra las propiedades de la organización del usuario. La
+aplicación publicada en Firebase Hosting (https://hostera-f4116.web.app/) se conecta con
+los RESTful Web Services publicados en Render, que validan el token de cada petición. Las
+capturas siguientes se tomaron de esas versiones publicadas con las dos cuentas de
+demostración: `demo.hostera`, de Lucía Martín, jefa de operaciones de la organización de
+Cartagena 04 y Lima 01, y `demo.arequipa`, de Diego Quispe, operador de Arequipa 01.
+
+**Inicio de sesión y registro.** Al abrir una ruta protegida sin sesión, como
+`/bookings`, la aplicación lleva al inicio de sesión y, después de ingresar, devuelve al
+usuario a la página que pidió. Desde el inicio de sesión se puede crear una cuenta, que
+pide el nombre completo, el nombre de usuario y una contraseña de 8 a 64 caracteres. Las
+dos páginas ofrecen el cambio entre inglés y español.
+
+<img src="assets/chapter-5/sprint-4-sign-in.png" alt="Página de inicio de sesión de la Frontend Web Application publicada" style="width:55%; height:auto;"/>
+
+*Figura 5.56. Inicio de sesión que muestra la aplicación al abrir `/bookings` sin una sesión iniciada.*
+
+<img src="assets/chapter-5/sprint-4-sign-up.png" alt="Página de registro de una cuenta nueva en la Frontend Web Application publicada" style="width:55%; height:auto;"/>
+
+*Figura 5.57. Registro de una cuenta, que inicia una organización nueva sin propiedades.*
+
+**Datos de cada organización.** Con la sesión de `demo.hostera`, el panorama operativo
+compara Cartagena 04 y Lima 01, y el selector de propiedad solo ofrece esas dos. Con la
+sesión de `demo.arequipa`, la misma vista solo muestra Arequipa 01, con sus propias
+reservas, habitaciones e ingresos. El menú de la cuenta muestra el nombre completo y el
+rol del usuario, el nombre de usuario con el que inició sesión, el cambio de idioma, los
+términos y condiciones y el cierre de sesión.
+
+<img src="assets/chapter-5/sprint-4-overview-organization-1.png" alt="Panorama operativo de la cuenta demo.hostera con Cartagena 04 y Lima 01" style="width:100%; height:auto;"/>
+
+*Figura 5.58. Panorama operativo de la cuenta `demo.hostera`, con las dos propiedades de su organización.*
+
+<img src="assets/chapter-5/sprint-4-account-menu.png" alt="Menú de la cuenta con el nombre, el rol y el cierre de sesión de Lucía Martín" style="width:100%; height:auto;"/>
+
+*Figura 5.59. Menú de la cuenta de Lucía Martín, con su rol de jefa de operaciones y el cierre de sesión.*
+
+<img src="assets/chapter-5/sprint-4-overview-organization-2.png" alt="Panorama operativo de la cuenta demo.arequipa con Arequipa 01" style="width:100%; height:auto;"/>
+
+*Figura 5.60. Panorama operativo de la cuenta `demo.arequipa`, que solo muestra Arequipa 01.*
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 En el Sprint 4 los RESTful Web Services agregan los endpoints de Identity and Access
@@ -6763,11 +6808,11 @@ propio del contexto, por ejemplo `InvalidCredentials` con `401 Unauthorized` o
 
 <img src="assets/chapter-5/sprint-4-scalar-authentication.png" alt="Documentación de los endpoints de autenticación en Scalar, con el inicio de sesión y su respuesta" style="width:100%; height:auto;"/>
 
-*Figura 5.56. Endpoints de autenticación documentados con OpenAPI y publicados en Scalar.*
+*Figura 5.61. Endpoints de autenticación documentados con OpenAPI y publicados en Scalar.*
 
 <img src="assets/chapter-5/sprint-4-scalar-users.png" alt="Documentación de los endpoints de usuarios en Scalar, con el requisito de token" style="width:100%; height:auto;"/>
 
-*Figura 5.57. Endpoints de registro y de usuarios documentados con OpenAPI y publicados en Scalar.*
+*Figura 5.62. Endpoints de registro y de usuarios documentados con OpenAPI y publicados en Scalar.*
 
 Los endpoints se probaron contra el servicio publicado con las cuentas de demostración.
 `demo.hostera` inició sesión y recibió su token, y con una contraseña incorrecta el
@@ -6782,6 +6827,49 @@ El envío de correos de confirmación no agrega endpoints. Cuando
 `POST /api/v1/properties/{propertyId}/bookings` registra una reserva, el servicio envía
 el correo al `guestEmail` de la reserva en el idioma de `preferredLanguage`, a través de
 Resend.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En el Sprint 4 se desplegaron las versiones `2.0.0` y `2.1.0` de los RESTful Web
+Services y las versiones `v3.0.0` y `v3.1.0` de la Frontend Web Application, además de la
+versión `v3.0.0` de la Landing Page.
+
+Los RESTful Web Services se siguen publicando en Render desde la rama `main` de
+`hostera-platform`, con el Blueprint del archivo `render.yaml`. En la versión `2.0.0` el
+Blueprint cambia la comprobación de salud al endpoint anónimo `/health`, que verifica la
+conexión con la base de datos, y deja que Render genere el secreto `TokenSettings__Secret`
+con el que se firman los tokens. También declara la clave de Resend, `Resend__ApiToken`,
+que se ingresa en Render como secreto, y la dirección remitente de los correos en
+`Communications__SenderAddress`. Desde esta versión, los servicios aplican al iniciar las
+migraciones pendientes de Entity Framework Core en lugar de crear el esquema con
+`EnsureCreated()`, por lo que la base de datos de Aiven for MySQL conserva sus datos entre
+versiones. La versión publicada es la `2.1.0`, del commit `e8ba93b`.
+
+La Frontend Web Application se sigue publicando en Firebase Hosting, en el proyecto
+`hostera-f4116`, con `npm run deploy`. La versión publicada es la `v3.1.0`, que envía el
+token de la sesión en la cabecera `Authorization` de cada petición a
+`https://hostera-platform.onrender.com/api/v1`. La Landing Page se publicó en GitHub Pages
+desde la rama `main` en su versión `v3.0.0`, que inserta los videos About-the-Product y
+About-the-Team y los sirve desde el mismo sitio.
+
+| Product | Repository | Deployment Platform | Source | Public URL | Version |
+|---|---|---|---|---|---|
+| Landing Page | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page | GitHub Pages | `main` / `/ (root)` | https://1asi0730-2620-8150-grafoverde.github.io/hostera-landing-page/ | `v3.0.0` |
+| Frontend Web Application | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa | Firebase Hosting | `dist/`, generado y publicado con `npm run deploy` | https://hostera-f4116.web.app/ | `v3.1.0` |
+| RESTful Web Services | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform | Render (Web Service con Docker, desde un Blueprint) | `main`, con `Dockerfile` y `render.yaml` | https://hostera-platform.onrender.com/scalar/v1 | `2.1.0` |
+| Base de datos | No aplica | Aiven for MySQL (Developer-1) | Conexión cifrada desde los RESTful Web Services, con migraciones al iniciar | No aplica | MySQL |
+
+<img src="assets/chapter-5/sprint-4-platform-release-2-1-0.png" alt="Release 2.1.0 de los RESTful Web Services en GitHub" style="width:100%; height:auto;"/>
+
+*Figura 5.63. Release `2.1.0` de los RESTful Web Services en GitHub, con los cambios de la versión publicada.*
+
+<img src="assets/chapter-5/sprint-4-frontend-release-3-1-0.png" alt="Release v3.1.0 de la Frontend Web Application en GitHub" style="width:100%; height:auto;"/>
+
+*Figura 5.64. Release `v3.1.0` de la Frontend Web Application en GitHub.*
+
+<img src="assets/chapter-5/sprint-4-landing-page-video.png" alt="Landing Page publicada con el video About-the-Product en la sección de producto" style="width:100%; height:auto;"/>
+
+*Figura 5.65. Landing Page publicada en su versión `v3.0.0`, con el video About-the-Product en la sección de producto.*
 
 ## 5.3. Validation Interviews
 
@@ -6824,7 +6912,7 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 <img src="assets/chapter-5/validation-interview-diego-lopez.png" alt="Captura de la entrevista de validación con Diego López por Google Meet, con la Landing Page de Hostera en pantalla compartida" style="width:70%; height:auto;"/>
 
-*Figura 5.58. Entrevista de validación con Diego López (segmento 1) por Google Meet.*
+*Figura 5.66. Entrevista de validación con Diego López (segmento 1) por Google Meet.*
 
 **Contexto.** Diego trabaja en un hotel de una sola sede en Ate. Hoy las reservas se registran en una página web pequeña y el inventario de insumos como jabón y champú se anota en papel y después se pasa a digital. Estima que revisar el estado del hotel (inventario, faltantes de limpieza y reservas) le ocupa cerca de la mitad de su jornada.
 
@@ -6878,7 +6966,7 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 
 <img src="assets/chapter-5/validation-interview-joaquin-fierro.png" alt="Captura de la entrevista de validación con Joaquín Fierro por videollamada" style="width:70%; height:auto;"/>
 
-*Figura 5.59. Entrevista de validación con Joaquín Fierro por videollamada.*
+*Figura 5.67. Entrevista de validación con Joaquín Fierro por videollamada.*
 
 **Contexto.** Hoy las reservas llegan por WhatsApp, correo y Booking y se anotan en un Excel compartido; el almacén se lleva en un cuaderno, y las tarjetas de las habitaciones se graban con el programa de las cerraduras, que no se conecta con nada más. Trabaja desde una PC con Chrome en recepción y, fuera del hotel, desde el celular por WhatsApp. Conocer el estado del hotel le toma unos 40 minutos al día.
 
