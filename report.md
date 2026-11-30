@@ -7305,7 +7305,7 @@ El video demuestra el funcionamiento del ecosistema desplegado: Website, perfil 
 
 ## Conclusiones y recomendaciones
 
-Esta sección recoge lo que dejó el proyecto desde su inicio hasta el cierre de AV2.
+Esta sección recoge lo que dejó el proyecto desde su inicio hasta el cierre de TB2.
 Se organiza por etapas del ciclo de vida del producto, desde la investigación con
 usuarios hasta el despliegue, e incluye lo que se corrigió en cada una a partir de
 las observaciones recibidas.
@@ -7367,9 +7367,14 @@ user flows y un prototipo navegable en Figma, además de los diagramas de
 arquitectura, de clases y de base de datos. Los 25 recorridos corresponden a las 25
 user stories de la aplicación web, de `US009` a `US033`.
 
-Ese diseño todavía no se ha probado con usuarios. Las sesiones de validación están
-previstas para las siguientes entregas, y son las que mostrarán si los recorridos
-coinciden con la forma en que trabaja un administrador de hotel.
+En TB2 el diseño se probó con usuarios en las sesiones de validación de la sección 5.3.
+Diego López y Joaquín Fierro, administradores de hoteles de una sola sede, recorrieron la
+Landing Page y la aplicación publicadas, completaron la mayoría de las tareas y
+calificaron la facilidad de uso con 4 de 5. La evaluación heurística de esas sesiones
+encontró 12 problemas, ninguno de severidad 4. Los tres de severidad 3 son que no hay un
+plan para un hotel de una sede con más de 10 habitaciones, que la Landing Page y la
+aplicación abren en inglés y que la reserva no pide el documento ni la nacionalidad del
+huésped.
 
 ### Implementación y despliegue
 
@@ -7398,23 +7403,32 @@ y el panorama operativo. La Frontend Web Application dejó la API de datos de
 demostración y pasó a trabajar con estos servicios en su versión `v2.0.0`, y la Landing
 Page se publicó en su versión `v3.0.0`.
 
+El Sprint 4 agregó el bounded context de Identity and Access Management: el registro,
+el inicio de sesión con tokens y la autorización por organización, con la que cada
+usuario solo ve las propiedades de su organización. También agregó el envío del correo
+de confirmación de una reserva a través del servicio externo Resend y las migraciones de
+la base de datos. Los servicios se publicaron en su versión `2.1.0`, la aplicación en la
+`v3.1.0` y la Landing Page en la `v3.0.0`, que inserta los videos About-the-Product y
+About-the-Team. Quedaron pendientes los reportes operativos y el envío del correo de
+confirmación desde la aplicación.
+
 En los repositorios se trabaja con Git Flow, Conventional Commits y Semantic
 Versioning. La Landing Page tiene versiones etiquetadas hasta la `v3.0.0`, el frontend
-hasta la `v2.0.0` y los servicios, la `1.0.0`.
+hasta la `v3.1.0` y los servicios hasta la `2.1.0`.
 
-### Estado de las hipótesis al cierre de AV2
+### Estado de las hipótesis al cierre de TB2
 
 Ninguno de los tres resultados de negocio puede medirse todavía, porque Hostera aún
-no tiene clientes. Por ahora solo hay evidencia del problema que cada hipótesis busca
-resolver, y viene de las entrevistas.
+no tiene clientes. La evidencia del problema viene de las entrevistas, y las sesiones de
+validación de TB2 muestran cómo respondieron los primeros usuarios a cada capacidad.
 
-| Hipótesis | Evidencia disponible | Lo que falta medir |
-|---|---|---|
-| 1. Panel de la propiedad activa | Los administradores de una sede dedican entre 30 minutos y 2 horas al día a cuadrar reservas, caja e inventario (F1, F3). | Cuánto tarda un administrador en conocer el estado de su propiedad con la primera versión del frontend, frente a lo que tarda hoy. |
-| 2. Reservas y disponibilidad sobre un mismo calendario | Las demoras en el check-in aparecen en las tres respuestas del segmento 1 y la doble reserva en dos de ellas (F1, F2, F3). | Si esas incidencias dejan de ocurrir durante un mes de uso. |
-| 3. Control de existencias por ubicación de almacén | Los tres respondientes del segmento 1 declaran descuadres de almacén al menos una vez al mes (F1, F2, F3). | Si los descuadres desaparecen del cierre de mes. |
-| 4. Reportes por propiedad y cambio de propiedad activa | Armar el consolidado toma entre una hora y medio día (F4, F5). En dos hoteles la información de cada sede se separa a propósito (E4, E5). | Cuánto tarda el consolidado dentro de la plataforma en operaciones con administración compartida. |
-| 5. Trazabilidad de los accesos con credenciales RFID | Es la necesidad principal de Wilson, que comparte tarjetas entre trabajadores (E2), y la última prioridad de F4 y F5. | Si los hoteles que comparten tarjetas eligen Hostera por esta capacidad. Requiere la integración RFID. |
+| Hipótesis | Evidencia de las entrevistas | Evidencia de la validación | Lo que falta medir |
+|---|---|---|---|
+| 1. Panel de la propiedad activa | Los administradores de una sede dedican entre 30 minutos y 2 horas al día a cuadrar reservas, caja e inventario (F1, F3). | Joaquín Fierro leyó las llegadas, la ocupación y las habitaciones libres en segundos, frente a los 40 minutos diarios que le toma hoy. Diego López, que estima que revisar el estado del hotel le ocupa cerca de la mitad de su jornada, completó la misma tarea. | Cuánto tiempo ahorra un administrador durante un mes de uso real. |
+| 2. Reservas y disponibilidad sobre un mismo calendario | Las demoras en el check-in aparecen en las tres respuestas del segmento 1 y la doble reserva en dos de ellas (F1, F2, F3). | Joaquín Fierro registró una reserva y la consideró más rápida que revisar su Excel y escribir por WhatsApp. Diego López buscó la disponibilidad primero en Bookings y la encontró en Rooms. | Si las demoras en el check-in y las dobles reservas dejan de ocurrir durante un mes de uso. |
+| 3. Control de existencias por ubicación de almacén | Los tres respondientes del segmento 1 declaran descuadres de almacén al menos una vez al mes (F1, F2, F3). | Los dos reconocieron el stock bajo. Diego López entendió el ajuste de existencias como un pedido al proveedor, y Joaquín Fierro registró una entrada con indicación del entrevistador. | Si los descuadres desaparecen del cierre de mes. |
+| 4. Reportes por propiedad y cambio de propiedad activa | Armar el consolidado toma entre una hora y medio día (F4, F5). En dos hoteles la información de cada sede se separa a propósito (E4, E5). | No se validó, porque los reportes operativos todavía no están disponibles. | Cuánto tarda el consolidado dentro de la plataforma en operaciones con administración compartida. |
+| 5. Trazabilidad de los accesos con credenciales RFID | Es la necesidad principal de Wilson, que comparte tarjetas entre trabajadores (E2), y la última prioridad de F4 y F5. | Diego López identificó el estado, el último acceso y el emisor de una credencial. Joaquín Fierro ubicó la credencial vencida, pero no entendió al inicio el término «Credentials». | Si los hoteles que comparten tarjetas eligen Hostera por esta capacidad. Requiere la integración RFID. |
 
 <div style="page-break-before: always;"></div>
 
@@ -7422,19 +7436,20 @@ resolver, y viene de las entrevistas.
 
 | Prioridad | Siguiente paso | Para qué |
 |---:|---|---|
-| 1 | Llevar la aplicación publicada a administradores de hoteles de una sede y medir cuánto tardan en conocer el estado de su propiedad. | Probar la hipótesis 1, que es la de mayor riesgo. |
-| 2 | Completar los reportes operativos (`US031`, `US032`), que quedaron fuera de la primera versión del frontend. | Probar la hipótesis 4 con responsables de cadenas pequeñas. |
-| 3 | Implementar el registro, el inicio de sesión y la autorización (`US009`, `US010`, `TS001` a `TS003`) antes de abrir los servicios a hoteles reales. | Proteger la información de cada propiedad antes de exponerla. |
-| 4 | Hacer que «Explore Starter» y «Explore Professional» abran el registro de su plan cuando estén implementados `US009` y `US010`. Desde la versión `v0.5.0` de la Landing Page ambos botones ya llevan a la aplicación. | Que el visitante que elige un plan empiece a usar Hostera desde el recorrido que le corresponde. |
-| 5 | Hacer más entrevistas en el segmento 2 con operaciones de administración compartida y agregar al formulario preguntas sobre personalidad, marcas e influencias. | Completar las fichas de User Persona con datos que hoy no se recogieron. |
-| 6 | Actualizar cada rama con `develop` antes de integrarla y mantener Git Flow y Conventional Commits. | Evitar que una integración reemplace cambios que otros integrantes ya habían subido. |
+| 1 | Corregir los tres problemas de severidad 3 de la evaluación heurística: ofrecer un plan para hoteles de una sede con más de 10 habitaciones, abrir la Landing Page y la aplicación en español o según el idioma del navegador, y pedir el documento y la nacionalidad del huésped en la reserva. | Quitar los obstáculos que los usuarios encontraron en la validación. |
+| 2 | Medir durante un mes de uso real cuánto tarda un administrador de una sede en conocer el estado de su propiedad. | Probar la hipótesis 1, que es la de mayor riesgo. |
+| 3 | Completar los reportes operativos (`US031`, `US032`, `TS016`), que quedaron pendientes del Sprint 4. | Probar la hipótesis 4 con responsables de cadenas pequeñas. |
+| 4 | Enviar el correo de confirmación desde la aplicación (`US034`) y configurar en Resend un remitente con el dominio de Hostera. | Que el huésped reciba la confirmación de su reserva desde una dirección de Hostera. |
+| 5 | Hacer que «Explore Starter» del encabezado de la Landing Page lleve al registro o a la aplicación, como el botón de la tarjeta del plan. | Que el visitante que elige un plan empiece a usar Hostera desde el recorrido que le corresponde. |
+| 6 | Completar las entrevistas de validación hasta tener de tres a cinco por segmento, y hacer más entrevistas en el segmento 2 con operaciones de administración compartida. | Validar la experiencia con más usuarios de cada segmento. |
+| 7 | Actualizar cada rama con `develop` antes de integrarla y mantener Git Flow y Conventional Commits. | Evitar que una integración reemplace cambios que otros integrantes ya habían subido. |
 
-Al cierre de AV2, Hostera tiene publicadas una Landing Page, su aplicación web y la
-primera versión de sus servicios, que guardan las reservas, las habitaciones, el
-inventario y los accesos de cada propiedad. El producto ya puede usarse de principio a
-fin, pero ninguna de sus hipótesis se ha probado todavía con administradores de hotel.
-Las entrevistas de validación tienen que poner la aplicación en sus manos y medir lo que
-hasta ahora solo se conoce por lo que contaron en las entrevistas.
+Al cierre de TB2, Hostera tiene publicadas una Landing Page, su aplicación web y sus
+servicios, con inicio de sesión y con la información de cada organización separada de
+las demás. Los primeros administradores de hotel que usaron la aplicación completaron la
+mayoría de sus tareas y encontraron problemas concretos que el roadmap prioriza. Los
+resultados de negocio de las hipótesis siguen sin medirse, porque requieren hoteles que
+usen Hostera en su operación diaria.
 
 ## Video About-the-Team
 
