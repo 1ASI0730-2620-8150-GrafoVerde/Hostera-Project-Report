@@ -6916,12 +6916,14 @@ token de la sesión en la cabecera `Authorization` de cada petición a
 desde la rama `main` en su versión `v3.0.0`, que inserta los videos About-the-Product y
 About-the-Team y los sirve desde el mismo sitio.
 
-| Product | Repository | Deployment Platform | Source | Public URL | Version |
-|---|---|---|---|---|---|
-| Landing Page | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page | GitHub Pages | `main` / `/ (root)` | https://1asi0730-2620-8150-grafoverde.github.io/hostera-landing-page/ | `v3.0.0` |
-| Frontend Web Application | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa | Firebase Hosting | `dist/`, generado y publicado con `npm run deploy` | https://hostera-f4116.web.app/ | `v3.1.0` |
-| RESTful Web Services | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform | Render (Web Service con Docker, desde un Blueprint) | `main`, con `Dockerfile` y `render.yaml` | https://hostera-platform.onrender.com/scalar/v1 | `2.1.0` |
-| Base de datos | No aplica | Aiven for MySQL (Developer-1) | Conexión cifrada desde los RESTful Web Services, con migraciones al iniciar | No aplica | MySQL |
+| Product                        | Repository | Deployment Platform                                 | Source                                                                      | Public URL | Version  |
+|--------------------------------|---|-----------------------------------------------------|-----------------------------------------------------------------------------|---|----------|
+| Landing Page                   | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-landing-page | GitHub Pages                                        | `main` / `/ (root)`                                                         | https://1asi0730-2620-8150-grafoverde.github.io/hostera-landing-page/ | `v3.0.0` |
+| Frontend Web Application       | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa | Firebase Hosting                                    | `dist/`, generado y publicado con `npm run deploy`                          | https://hostera-f4116.web.app/ | `v3.1.0` |
+| RESTful Web Services           | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform | Render (Web Service con Docker, desde un Blueprint) | `main`, con `Dockerfile` y `render.yaml`                                    | https://hostera-platform.onrender.com/scalar/v1 | `2.1.0`  |
+| (AWS) Frontend Web Application | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-frontend-wa | Amazon Web Services (AWS) – Amplify                                  | Rama `feature/amplify-hosting` del repositorio del frontend                 | https://feature-amplify-hosting.d1n0idd11w6le5.amplifyapp.com| `v1.0.0` |
+| (AWS) RESTful Web Services     | https://github.com/1ASI0730-2620-8150-GrafoVerde/hostera-platform | Amazon Web Services (AWS) – Amazon ECS (Web Service con Docker, desde un Blueprint)     | `main`, con `Dockerfile` y `render.yaml`                                    | https://u2-f3ebee09069b4e98b66a816f078f7f18.ecs.us-east-1.on.aws/health | `1.0.0`  |
+| Base de datos                  | No aplica | Aiven for MySQL (Developer-1)                       | Conexión cifrada desde los RESTful Web Services, con migraciones al iniciar | No aplica | MySQL    |
 
 <img src="assets/chapter-5/sprint-4-platform-release-2-1-0.png" alt="Release 2.1.0 de los RESTful Web Services en GitHub" style="width:100%; height:auto;"/>
 
