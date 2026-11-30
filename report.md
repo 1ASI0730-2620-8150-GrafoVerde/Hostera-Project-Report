@@ -293,6 +293,7 @@ panorama operativo, como muestra la sección 5.2.3.8.
   - [5.2.4. Sprint 4](#524-sprint-4)
     - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
     - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+    - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
 - [5.3. Validation Interviews](#53-validation-interviews)
   - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
   - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -6463,6 +6464,70 @@ En la matriz Leadership-and-Collaboration (LACX), `L` representa al líder del a
 | Condori Urviola, Mateo Sebastián | `BeyaminUv` |          C           |          L           |        N/A        |           L            |             N/A              |
 | Santana Luna, José Antonio       | `JhosBY2005` |         N/A          |         N/A          |        N/A        |           C            |             N/A              |  
 
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 descompone las seis stories completadas en el sprint en 16 tareas
+de entre 4 y 8 horas, que suman 69 horas. Las tareas cubren el bounded context de
+Identity and Access Management en los servicios y en la aplicación, la autorización
+por propiedad en todos los contextos, el envío de correos de confirmación de reservas
+con Resend y una tarea sin story asociada para aplicar las migraciones de la base de
+datos al iniciar los servicios. Las tareas se registran en el tablero del proyecto en
+YouTrack (https://jqcuba.youtrack.cloud/projects/US/agiles/204-1/218-5).
+
+El responsable de cada tarea es el integrante que realizó sus commits en los
+repositorios `hostera-platform` y `hostera-frontend-wa`. Todas las tareas quedaron en
+estado Done al cierre del sprint.
+
+<table class="sprint-backlog">
+  <colgroup>
+    <col style="width: 8%">
+    <col style="width: 13%">
+    <col style="width: 10%">
+    <col style="width: 14%">
+    <col style="width: 23%">
+    <col style="width: 11%">
+    <col style="width: 10%">
+    <col style="width: 11%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Sprint #</th>
+      <td colspan="7">Sprint 4</td>
+    </tr>
+    <tr>
+      <th colspan="2">User Story</th>
+      <th colspan="6">Work-Item / Task</th>
+    </tr>
+    <tr>
+      <th>Story Id</th>
+      <th>Story Title</th>
+      <th>Task Id</th>
+      <th>Task Title</th>
+      <th>Task Description</th>
+      <th>Estimation (Hours)</th>
+      <th>Assigned To</th>
+      <th>Status<br>(To-do / In-Process / To-Review / Done)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>TS001</td><td>Register an account through the API</td><td>TS001-T1</td><td>Model users and their accounts</td><td>Agregado <code>User</code>, comandos de registro e inicio de sesión, consultas, repositorio, mapeo a MySQL y errores de IAM en inglés y español.</td><td>5</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>TS001</td><td>Register an account through the API</td><td>TS001-T2</td><td>Hash passwords and register accounts</td><td>Contraseñas con BCrypt, servicios de comandos y consultas de usuarios, recursos, assemblers y endpoints de registro y de usuarios.</td><td>5</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>TS001</td><td>Register an account through the API</td><td>TS001-T3</td><td>Give each user a full name and a role</td><td>Nombre completo y rol de cada usuario, con su migración, su respuesta en la API y el perfil de las cuentas de demostración.</td><td>4</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>TS002</td><td>Authenticate an operator through the API</td><td>TS002-T1</td><td>Issue and validate JSON Web Tokens</td><td>Configuración del token, emisión y validación de JSON Web Tokens al iniciar sesión, facade del contexto IAM y registro de sus servicios.</td><td>4</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>TS002</td><td>Authenticate an operator through the API</td><td>TS002-T2</td><td>Require a bearer token on every endpoint</td><td>Middleware de autorización, atributo <code>AllowAnonymous</code>, esquema bearer en la referencia de la API, health check anónimo y secreto del token en Render.</td><td>4</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>TS003</td><td>Enforce property-scoped authorization</td><td>TS003-T1</td><td>Assign users to organizations</td><td>Organización de cada usuario incluida en el token, búsqueda de usuarios y propiedades por organización y consulta de la organización de una propiedad desde Rooms.</td><td>4</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>TS003</td><td>Enforce property-scoped authorization</td><td>TS003-T2</td><td>Resolve the property of each request</td><td>Resolución de la propiedad de cada recurso en Rooms, Bookings, Inventory, Access Control y Overview, para limitar las peticiones a las propiedades de la organización del usuario.</td><td>4</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>TS003</td><td>Enforce property-scoped authorization</td><td>TS003-T3</td><td>Seed the demonstration organizations and accounts</td><td>Propiedad Arequipa 01 de una segunda organización con su personal, una cuenta de demostración por organización y documentación de la autenticación.</td><td>4</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>US009</td><td>Sign in to Hostera</td><td>US009-T1</td><td>Connect the application with the authentication endpoints</td><td>Modelo de usuario y sesión, store de IAM para registrarse, iniciar y cerrar sesión, sesión guardada en el navegador, envío del token y guard de autenticación.</td><td>4</td><td>Joaquin Cuba</td><td>Done</td></tr>
+    <tr><td>US009</td><td>Sign in to Hostera</td><td>US009-T2</td><td>Build the sign-in and sign-up pages</td><td>Páginas de inicio de sesión y de registro con sus traducciones, acceso a los espacios de trabajo solo con sesión iniciada y cierre de sesión desde el menú de la cuenta.</td><td>4</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>US009</td><td>Sign in to Hostera</td><td>US009-T3</td><td>Show the name and role of the user</td><td>Nombre completo en el registro, nombre de los roles en inglés y español, y nombre y rol del usuario en el menú de la cuenta.</td><td>4</td><td>Mateo Condori</td><td>Done</td></tr>
+    <tr><td>TS019</td><td>Integrate Resend email delivery into the application</td><td>TS019-T1</td><td>Add the Resend client and its settings</td><td>SDK de Resend, configuración del correo, cliente de envío, registro de los servicios y variables del correo en el Blueprint de Render.</td><td>4</td><td>Joaquin Cuba</td><td>Done</td></tr>
+    <tr><td>TS018</td><td>Send booking confirmation emails through an external service</td><td>TS018-T1</td><td>Model and record booking confirmations</td><td>Agregado de confirmación de reserva con su comando, estado de entrega, idioma, fechas de auditoría, repositorio, mapeo a MySQL y facade del contexto Communications.</td><td>6</td><td>Joaquin Cuba</td><td>Done</td></tr>
+    <tr><td>TS018</td><td>Send booking confirmation emails through an external service</td><td>TS018-T2</td><td>Write the confirmation email</td><td>Correo saliente, contrato del servicio de correo y textos de la confirmación de reserva en inglés y español.</td><td>4</td><td>Joaquin Cuba</td><td>Done</td></tr>
+    <tr><td>TS018</td><td>Send booking confirmation emails through an external service</td><td>TS018-T3</td><td>Email the guest when a booking is created</td><td>Servicio de comunicación con el huésped en Bookings, nombres de la propiedad y del tipo de habitación desde Rooms, opción para omitir la confirmación y reservas de demostración sin envío de correos.</td><td>5</td><td>Joaquin Cuba</td><td>Done</td></tr>
+    <tr><td>N/A</td><td>Tarea sin story asociada</td><td>S4-T1</td><td>Apply database migrations on startup</td><td>Herramientas de Entity Framework Core, migración inicial del esquema, aplicación de las migraciones pendientes al iniciar y su documentación.</td><td>4</td><td>Joaquin Cuba</td><td>Done</td></tr>
+  </tbody>
+</table>
 
 ## 5.3. Validation Interviews
 
