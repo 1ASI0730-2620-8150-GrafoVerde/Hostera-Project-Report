@@ -6480,11 +6480,45 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 |  pequeñas cadenas hoteleras | Web Application | Revise si la sede Lima 01 tiene algún insumo con stock crítico y en qué almacén está                                                          |
 |  pequeñas cadenas hoteleras | Web Application | En Lima 01 hay que dar acceso a un nuevo trabajador de limpieza. Emita su credencial y luego revise los últimos accesos registrados.          |
 |  pequeñas cadenas hoteleras | Web Application | Cambie el idioma de la aplicación a español                                                                                                   |
-**Metodología:** Sesiones de 30-40 minutos. Cada entrevistado recibió una guía con tareas específicas sobre el producto desplegado y se registraron sus apreciaciones sobre usabilidad, claridad y utilidad percibida.
+**Metodología:** Sesiones de 30-40 minutos. Cada entrevistado recibió una guía con tareas específicas sobre el producto desplegado y se registraron sus apreciaciones sobre usabilidad, claridad y utilidad percibida. En la entrevista del segmento 1 con Diego López, la sesión fue guiada: el entrevistador compartió su pantalla con la cuenta de demostración de Arequipa 01, un hotel de una sola sede, y antes de cada clic el entrevistado dijo qué veía y dónde lo buscaría.
 
 ---
 ### 5.3.2. Registro de Entrevistas
 
+#### Segmento 01: Hoteles independientes
+
+| Campo | Entrevistado |
+| :--- | :--- |
+| **Nombres y apellidos** | Diego López |
+| **Edad** | 25 años |
+| **Distrito** | Ate, Lima |
+| **Ocupación** | Administrador del área de limpieza de un hotel mediano de una sola sede |
+| **Fecha** | 29 de noviembre de 2026 |
+| **Duración** | 27 min (sesión de 30 min sin los momentos de preparación) |
+| **Entrevistador** | José Antonio Santana Luna (`JhosBY2005`) |
+| **Modalidad** | Sesión guiada por Google Meet: el entrevistador compartió su pantalla y recorrió la Landing Page y la Web Application con la cuenta de demostración de Arequipa 01; antes de cada clic el entrevistado dijo qué veía y dónde lo buscaría |
+| **Productos evaluados** | Landing Page + Web Application |
+| **URL de la entrevista** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410105_upc_edu_pe/IQCIKntJ34-YQ6kyj-u1uqc6AWxG1TNdkduhJxgkiDP2mHU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Hg6a3G |
+
+<img src="assets/chapter-5/validation-interview-diego-lopez.png" alt="Captura de la entrevista de validación con Diego López por Google Meet, con la Landing Page de Hostera en pantalla compartida" style="width:70%; height:auto;"/>
+
+*Figura 5.56. Entrevista de validación con Diego López (segmento 1) por Google Meet.*
+
+**Contexto.** Diego trabaja en un hotel de una sola sede en Ate. Hoy las reservas se registran en una página web pequeña y el inventario de insumos como jabón y champú se anota en papel y después se pasa a digital. Estima que revisar el estado del hotel (inventario, faltantes de limpieza y reservas) le ocupa cerca de la mitad de su jornada.
+
+| Tarea | Resultado | Observación |
+| :--- | :--- | :--- |
+| L1. Primera impresión de la Landing Page | Completada | Describió la propuesta a partir de la imagen del panel: inventario, habitaciones, reservas, accesos y reportes. Destacó tener «todo en una sola parte» sin cambiar de herramienta. |
+| L2. Plan y precio | Completada con aclaración | En el primer intento entendió «precios» como el precio de las habitaciones; tras aclarar la pregunta encontró Pricing en el encabezado. Eligió el plan Professional por los reportes y el soporte prioritario, aunque ese plan está pensado para cadenas de 2 a 5 sedes. |
+| L3. Paso a la aplicación | Completada con desvío | Eligió «Explore Starter». Estando ya en la sección de precios, el clic no cambió la página: el botón del encabezado lleva a la tarjeta del plan (`#starter`) y no a la aplicación. Luego identificó «Sign in» como entrada. |
+| A1. Estado del hotel | Completada | Leyó las llegadas del día y ubicó en el resumen las habitaciones libres y la ocupación; lo primero que vio fueron los ingresos. Valoró ver los estados de habitación (disponible, ocupada, bloqueada, fuera de servicio). |
+| A2. Confirmar una reserva | Completada | Fue directo a Bookings y leyó que la reserva de Jorge Vilca estaba pendiente y sin pago. |
+| A3. Disponibilidad para una reserva nueva | Parcial | Buscó primero en las fechas de Bookings y después en Rooms, donde ubicó la disponibilidad por fechas. En la sesión no se registró la reserva. |
+| A4. Insumos que se acaban | Completada con confusión | Fue a Inventory y reconoció el stock bajo, pero entendió el ajuste de existencias como un pedido al proveedor. |
+| A5. Tarjeta perdida | Completada | En Access Control identificó el estado de la credencial, su último acceso y quién la emitió. |
+| A6. Idioma | Completada | Buscó el cambio de idioma en el menú del usuario, donde está el selector. |
+
+**Valoración.** Calificó la facilidad de uso con 4 de 5: dijo que aprende más rápido usando la aplicación que viéndola. Le parecieron útiles el estado de las habitaciones, el control de tarjetas con su historial y el inventario. La sección de almacenes («ubicaciones de almacenamiento») no le quedó clara hasta abrirla. Propuso agregar en el panel un gráfico del stock del inventario, como el de ingresos. Dijo que usaría Hostera, que el plan Professional le parece un precio justo y que lo recomendaría porque muchos hoteles aún llevan el inventario en papel.
 
 #### Segmento 02: Pequeñas cadenas hoteleras
 
@@ -6523,6 +6557,17 @@ Para la validación del producto final se diseñaron sesiones estructuradas en l
 |  Consistencia y estándares | Coherencia visual entre landing y web app | Design system uniforme en colores, tipografía y navegación | 5 |
 |  Flexibilidad y eficiencia | Dashboard accesible desde navegador sin instalación | Acceso desde Chrome en desktop y móvil| 4 |
 |  Diseño estético y minimalista | Interfaz limpia orientada a datos operativos | Entrevistados no reportan sobrecarga visual | 5 | 
+
+**Problemas observados en la entrevista con Diego López (segmento 1).** La severidad sigue la escala del formato de evaluación heurística del enunciado: 1 = cosmético, 2 = menor, 3 = mayor, 4 = catastrófico.
+
+| Problema | Heurística o principio | Severidad | Recomendación |
+| :--- | :--- | :---: | :--- |
+| «Explore Starter» del encabezado y de la portada lleva a la tarjeta del plan (`#starter`); desde la sección de precios el clic no produce un cambio visible, y el entrevistado esperaba entrar a la aplicación. | Visibilidad del estado del sistema | 2 | Que el botón del encabezado lleve a la aplicación, como el de la tarjeta del plan, o que su texto indique que muestra los planes. |
+| El plan Starter cubre hasta 10 habitaciones y Professional está pensado para cadenas; un hotel mediano de una sola sede no encuentra su plan. | Relación entre el sistema y el mundo real | 3 | Revisar los límites de los planes o agregar una opción para hoteles de una sede con más de 10 habitaciones. |
+| El ajuste de existencias se interpretó como un pedido al proveedor. | Relación entre el sistema y el mundo real | 2 | Nombrar la acción como registro de entradas y salidas, y explicar su efecto. |
+| La sección de ubicaciones de almacenamiento no fue clara hasta abrirla. | Reconocer antes que recordar (arquitectura de información) | 2 | Agregar una descripción corta o un ejemplo en la pestaña. |
+| La consulta de disponibilidad se buscó primero en Bookings y después en Rooms. | Consistencia y estándares | 2 | Ofrecer la consulta de disponibilidad también desde la creación de la reserva. |
+| El entrevistado esperaba una sección de reportes de incidencias de habitaciones, que aún no existe (US031 y US032 pasan al Sprint 4). | Flexibilidad y eficiencia de uso | 1 | Mantener los reportes en el Sprint 4 y aclarar en la Landing Page qué funciones están disponibles hoy. |
 
 ## 5.4. Video About-the-Product
 
